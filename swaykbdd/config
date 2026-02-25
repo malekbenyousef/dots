@@ -1,0 +1,7 @@
+# ~/.config/swaykbdd/config
+
+# Define the layouts
+layouts = us,ara
+
+# Define the shortcut to switch layouts
+switch_key = Super+Space

@@ -1,0 +1,6 @@
+MONGODB_URI=mongodb+srv://malkbenyoussef2002:GypVPjvLabUwpSG8@quizgame.4rcz7x4.mongodb.net/?retryWrites=true&w=majority&appName=quizgame
+NEXTAUTH_URL=http://localhost:3000
+NEXTAUTH_SECRET=your-secret-key-here # Replace with a secure secret key 
+
+
+NEXT_PUBLIC_HOST=http://192.168.1.108:3000

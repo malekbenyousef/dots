@@ -1,0 +1,6 @@
+2025-05-15 21:10:28.474 [info] updateURL https://api2.cursor.sh/updates/api/update/linux-x64/cursor/0.49.6/a4218a1feb1704fe0cd768f84c9099f79b1f736a33cdda7469731dda1d47b958/stable
+2025-05-15 21:10:28.475 [info] update#setState idle
+2025-05-15 21:10:58.475 [info] update#setState checking for updates
+2025-05-15 21:10:59.374 [info] update#setState ready
+2025-05-15 21:17:46.110 [info] Extension host with pid 702124 exited with code: 0, signal: unknown.
+2025-05-15 21:17:46.140 [error] [UtilityProcess id: 1, type: fileWatcher, pid: 702100]: crashed with code 15 and reason 'killed'

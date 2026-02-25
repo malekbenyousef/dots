@@ -1,0 +1,143 @@
+2025-05-16 00:14:44.471 [error] Failed to check if file sync is enabled for user {}
+2025-05-16 00:14:44.471 [error] Failed to fetch fsConfig File sync is disabled
+2025-05-16 00:14:44.471 [error] Failed to fetch fsConfig File sync is disabled
+2025-05-16 00:14:44.537 [info] [registerEventListeners] Registering event listeners
+2025-05-16 00:14:45.877 [info] [ENABLED STATUS] Filesync enabled from server.
+2025-05-16 00:14:45.877 [error] Failed to fetch fsConfig File sync is disabled
+2025-05-16 00:14:45.877 [error] Failed to fetch fsConfig File sync is disabled
+2025-05-16 00:14:46.786 [info] [ENABLED STATUS] Filesync enabled from server.
+2025-05-16 00:14:47.313 [info] Fetched fsConfig in 526.454130000001ms
+2025-05-16 00:14:47.313 [info] FSConfig response: {"checkFilesyncHashPercent":0.004999999888241291,"rateLimiterBreakerResetTimeMs":300000,"rateLimiterRps":10,"rateLimiterBurstCapacity":50,"maxRecentUpdatesStored":100,"maxModelVersionCacheSize":100,"maxFileSizeToSyncBytes":500000,"syncRetryMaxAttempts":3,"syncRetryInitialDelayMs":20,"syncRetryTimeMultiplier":2,"fileSyncStatusMaxCacheSize":5,"successiveSyncsRequiredForReliance":5,"extraSuccessfulSyncsNeededAfterErrors":0,"bigChangeStrippingThresholdBytes":10000,"lastNUpdatesToSend":15,"fileSyncStatusTtlMs":300000,"syncDebounceMs":250,"syncUpdateThreshold":10}
+2025-05-16 00:14:47.314 [info] File sync enabled status: true
+2025-05-16 00:14:47.314 [info] Starting sync of visible tabs
+2025-05-16 00:14:47.482 [info] Uploaded file src/app/api/games/[gameId]/answer/route.ts modelVersion=1 in 163.56652899999972ms
+2025-05-16 00:14:47.482 [info] Synced all visible tabs in 168.53440899999987ms
+2025-05-16 00:14:47.638 [info] Starting sync of visible tabs
+2025-05-16 00:14:47.802 [info] [ENABLED STATUS] Filesync enabled from server.
+2025-05-16 00:14:47.805 [info] Uploaded file src/app/api/games/[gameId]/answer/route.ts modelVersion=1 in 155.8405469999998ms
+2025-05-16 00:14:47.805 [info] Synced all visible tabs in 168.2857039999999ms
+2025-05-16 00:14:47.959 [info] Fetched fsConfig in 156.69491500000004ms
+2025-05-16 00:14:47.959 [info] FSConfig response: {"checkFilesyncHashPercent":0.004999999888241291,"rateLimiterBreakerResetTimeMs":300000,"rateLimiterRps":10,"rateLimiterBurstCapacity":50,"maxRecentUpdatesStored":100,"maxModelVersionCacheSize":100,"maxFileSizeToSyncBytes":500000,"syncRetryMaxAttempts":3,"syncRetryInitialDelayMs":20,"syncRetryTimeMultiplier":2,"fileSyncStatusMaxCacheSize":5,"successiveSyncsRequiredForReliance":5,"extraSuccessfulSyncsNeededAfterErrors":0,"bigChangeStrippingThresholdBytes":10000,"lastNUpdatesToSend":15,"fileSyncStatusTtlMs":300000,"syncDebounceMs":250,"syncUpdateThreshold":10}
+2025-05-16 00:18:07.194 [info] Synced file src/app/api/games/[gameId]/answer/route.ts modelVersion=2 in 323.6157810000004ms
+2025-05-16 00:18:07.200 [info] Synced file src/app/api/games/[gameId]/answer/route.ts modelVersion=2 in 615.6846749999968ms
+2025-05-16 00:18:08.320 [info] [ENABLED STATUS] Filesync enabled from server.
+2025-05-16 00:18:08.482 [info] Fetched fsConfig in 161.62605899997288ms
+2025-05-16 00:18:08.482 [info] FSConfig response: {"checkFilesyncHashPercent":0.004999999888241291,"rateLimiterBreakerResetTimeMs":300000,"rateLimiterRps":10,"rateLimiterBurstCapacity":50,"maxRecentUpdatesStored":100,"maxModelVersionCacheSize":100,"maxFileSizeToSyncBytes":500000,"syncRetryMaxAttempts":3,"syncRetryInitialDelayMs":20,"syncRetryTimeMultiplier":2,"fileSyncStatusMaxCacheSize":5,"successiveSyncsRequiredForReliance":5,"extraSuccessfulSyncsNeededAfterErrors":0,"bigChangeStrippingThresholdBytes":10000,"lastNUpdatesToSend":15,"fileSyncStatusTtlMs":300000,"syncDebounceMs":250,"syncUpdateThreshold":10}
+2025-05-16 00:18:08.482 [info] File sync enabled status: true
+2025-05-16 00:18:08.482 [info] Starting sync of visible tabs
+2025-05-16 00:18:08.482 [info] Synced all visible tabs in 0.17369500000495464ms
+2025-05-16 00:18:38.325 [info] Synced file src/app/api/games/[gameId]/answer/route.ts modelVersion=4 in 166.84613499999978ms
+2025-05-16 00:18:40.065 [info] Synced file src/app/api/games/[gameId]/answer/route.ts modelVersion=8 in 216.65630699999747ms
+2025-05-16 00:18:40.353 [info] Synced file src/app/api/games/[gameId]/answer/route.ts modelVersion=8 in 225.129380999977ms
+2025-05-16 00:19:12.356 [info] Synced file src/app/api/games/[gameId]/answer/route.ts modelVersion=10 in 205.59938500000862ms
+2025-05-16 00:19:14.061 [info] Synced file src/app/api/games/[gameId]/answer/route.ts modelVersion=14 in 356.537982000038ms
+2025-05-16 00:23:26.291 [info] Synced file src/app/api/games/[gameId]/answer/route.ts modelVersion=15 in 168.69860500004143ms
+2025-05-16 00:23:27.321 [info] [ENABLED STATUS] Filesync enabled from server.
+2025-05-16 00:23:27.475 [info] Fetched fsConfig in 153.74838199990336ms
+2025-05-16 00:23:27.475 [info] FSConfig response: {"checkFilesyncHashPercent":0.004999999888241291,"rateLimiterBreakerResetTimeMs":300000,"rateLimiterRps":10,"rateLimiterBurstCapacity":50,"maxRecentUpdatesStored":100,"maxModelVersionCacheSize":100,"maxFileSizeToSyncBytes":500000,"syncRetryMaxAttempts":3,"syncRetryInitialDelayMs":20,"syncRetryTimeMultiplier":2,"fileSyncStatusMaxCacheSize":5,"successiveSyncsRequiredForReliance":5,"extraSuccessfulSyncsNeededAfterErrors":0,"bigChangeStrippingThresholdBytes":10000,"lastNUpdatesToSend":15,"fileSyncStatusTtlMs":300000,"syncDebounceMs":250,"syncUpdateThreshold":10}
+2025-05-16 00:23:27.475 [info] File sync enabled status: true
+2025-05-16 00:23:27.475 [info] Starting sync of visible tabs
+2025-05-16 00:23:27.475 [info] Synced all visible tabs in 0.13060299993958324ms
+2025-05-16 00:23:37.946 [info] Synced file src/app/api/games/[gameId]/answer/route.ts modelVersion=17 in 267.21482699993066ms
+2025-05-16 00:23:39.334 [info] Synced file src/app/api/games/[gameId]/answer/route.ts modelVersion=21 in 155.43854000000283ms
+2025-05-16 00:23:39.585 [info] Synced file src/app/api/games/[gameId]/answer/route.ts modelVersion=21 in 152.15062299999408ms
+2025-05-16 00:27:29.579 [info] Uploaded file src/app/api/games/[gameId]/timer/route.ts modelVersion=2 in 768.2058749999851ms
+2025-05-16 00:27:29.583 [info] Uploaded file src/app/api/games/[gameId]/timer/route.ts modelVersion=2 in 805.4183559999801ms
+2025-05-16 00:27:29.584 [info] Uploaded file src/app/api/games/[gameId]/timer/route.ts modelVersion=4 in 738.8556369999424ms
+2025-05-16 00:27:29.660 [info] Uploaded file src/app/api/games/[gameId]/timer/route.ts modelVersion=4 in 816.9447510000318ms
+2025-05-16 00:27:50.121 [info] Synced file src/app/api/games/[gameId]/timer/route.ts modelVersion=6 in 202.3664319999516ms
+2025-05-16 00:27:51.436 [info] Synced file src/app/api/games/[gameId]/timer/route.ts modelVersion=11 in 156.8426299999701ms
+2025-05-16 00:28:41.484 [info] Uploaded file src/app/(game)/game/[gameId]/page.js modelVersion=2 in 170.90663800004404ms
+2025-05-16 00:28:41.491 [info] Uploaded file src/app/(game)/game/[gameId]/page.js modelVersion=2 in 175.83345100004226ms
+2025-05-16 00:34:45.739 [info] Uploaded file src/app/(game)/game/[gameId]/page.js modelVersion=2 in 747.1470539998263ms
+2025-05-16 00:34:45.741 [info] Uploaded file src/app/(game)/game/[gameId]/page.js modelVersion=2 in 744.5058659999631ms
+2025-05-16 00:34:45.742 [info] Uploaded file src/app/(game)/game/[gameId]/page.js modelVersion=2 in 548.597029000055ms
+2025-05-16 00:34:45.742 [info] Uploaded file src/app/(game)/game/[gameId]/page.js modelVersion=2 in 547.9410790000111ms
+2025-05-16 00:36:54.177 [info] Synced file src/app/(game)/game/[gameId]/page.js modelVersion=4 in 650.3539549999405ms
+2025-05-16 00:36:55.212 [info] Synced file src/app/(game)/game/[gameId]/page.js modelVersion=8 in 163.5525599999819ms
+2025-05-16 00:40:36.623 [info] Synced file src/app/(game)/game/[gameId]/page.js modelVersion=10 in 587.0371789999772ms
+2025-05-16 00:40:37.450 [info] Synced file src/app/(game)/game/[gameId]/page.js modelVersion=14 in 160.5679629999213ms
+2025-05-16 00:41:04.244 [info] Handled visible editors change in 0.8026159999426454ms
+2025-05-16 00:41:04.315 [info] Handled visible editors change in 1.6912759998813272ms
+2025-05-16 00:43:21.242 [info] Synced file src/app/(game)/game/[gameId]/page.js modelVersion=15 in 328.0639709997922ms
+2025-05-16 00:43:21.629 [info] Synced file src/app/(game)/game/[gameId]/page.js modelVersion=15 in 160.06866700015962ms
+2025-05-16 00:43:22.103 [info] [ENABLED STATUS] Filesync enabled from server.
+2025-05-16 00:43:22.264 [info] Fetched fsConfig in 161.166642999975ms
+2025-05-16 00:43:22.264 [info] FSConfig response: {"checkFilesyncHashPercent":0.004999999888241291,"rateLimiterBreakerResetTimeMs":300000,"rateLimiterRps":10,"rateLimiterBurstCapacity":50,"maxRecentUpdatesStored":100,"maxModelVersionCacheSize":100,"maxFileSizeToSyncBytes":500000,"syncRetryMaxAttempts":3,"syncRetryInitialDelayMs":20,"syncRetryTimeMultiplier":2,"fileSyncStatusMaxCacheSize":5,"successiveSyncsRequiredForReliance":5,"extraSuccessfulSyncsNeededAfterErrors":0,"bigChangeStrippingThresholdBytes":10000,"lastNUpdatesToSend":15,"fileSyncStatusTtlMs":300000,"syncDebounceMs":250,"syncUpdateThreshold":10}
+2025-05-16 00:43:22.264 [info] File sync enabled status: true
+2025-05-16 00:43:22.264 [info] Starting sync of visible tabs
+2025-05-16 00:43:22.264 [info] Synced all visible tabs in 0.13074300019070506ms
+2025-05-16 00:43:28.571 [info] Handled visible editors change in 0.34578400012105703ms
+2025-05-16 00:43:29.189 [info] Uploaded file src/lib/questions/predefined.ts modelVersion=1 in 161.26267399988137ms
+2025-05-16 00:43:29.189 [info] Handled visible editors change in 480.49353999993764ms
+2025-05-16 00:49:19.785 [info] Uploaded file src/lib/models/Game.ts modelVersion=2 in 902.9861330001149ms
+2025-05-16 00:49:19.791 [info] Uploaded file src/lib/models/Game.ts modelVersion=2 in 758.3248710001353ms
+2025-05-16 00:49:19.792 [info] Uploaded file src/lib/models/Game.ts modelVersion=2 in 757.1299570000265ms
+2025-05-16 00:49:19.792 [info] Uploaded file src/lib/models/Game.ts modelVersion=2 in 906.5249909998383ms
+2025-05-16 00:49:37.093 [info] Uploaded file src/app/api/games/[gameId]/timer/route.ts modelVersion=2 in 235.64021399989724ms
+2025-05-16 00:49:37.094 [info] Uploaded file src/app/api/games/[gameId]/timer/route.ts modelVersion=2 in 235.3602899997495ms
+2025-05-16 00:49:37.296 [info] Uploaded file src/app/api/games/[gameId]/timer/route.ts modelVersion=2 in 314.704311999958ms
+2025-05-16 00:49:37.296 [info] Uploaded file src/app/api/games/[gameId]/timer/route.ts modelVersion=2 in 314.19272600021213ms
+2025-05-16 00:49:56.869 [info] Uploaded file src/app/api/games/[gameId]/start/route.ts modelVersion=2 in 159.11624300014228ms
+2025-05-16 00:49:56.873 [info] Uploaded file src/app/api/games/[gameId]/start/route.ts modelVersion=2 in 160.66273800004274ms
+2025-05-16 00:49:57.002 [info] Uploaded file src/app/api/games/[gameId]/start/route.ts modelVersion=2 in 160.502592000179ms
+2025-05-16 00:49:57.003 [info] Uploaded file src/app/api/games/[gameId]/start/route.ts modelVersion=2 in 160.23866100003943ms
+2025-05-16 01:06:29.931 [info] Uploaded file src/app/api/games/[gameId]/timer/route.ts modelVersion=3 in 852.1468509999104ms
+2025-05-16 01:08:49.663 [info] Synced file src/app/api/games/[gameId]/timer/route.ts modelVersion=4 in 473.3894949997775ms
+2025-05-16 01:09:18.833 [info] Synced file src/app/api/games/[gameId]/timer/route.ts modelVersion=5 in 175.9367469996214ms
+2025-05-16 01:10:24.150 [info] Uploaded file src/app/(game)/game/[gameId]/page.js modelVersion=15 in 575.2911330000497ms
+2025-05-16 01:10:58.518 [info] Uploaded file src/app/api/games/[gameId]/answer/route.ts modelVersion=22 in 165.85920799989253ms
+2025-05-16 01:10:58.521 [info] Uploaded file src/app/api/games/[gameId]/answer/route.ts modelVersion=22 in 167.83138599991798ms
+2025-05-16 01:12:00.699 [info] Uploaded file src/lib/models/Game.ts modelVersion=1 in 540.7264060000889ms
+2025-05-16 01:12:17.022 [info] Uploaded file src/app/(game)/lobby/page.js modelVersion=2 in 154.51495899958536ms
+2025-05-16 01:12:17.026 [info] Uploaded file src/app/(game)/lobby/page.js modelVersion=2 in 156.9980959999375ms
+2025-05-16 01:12:27.079 [info] Uploaded file src/app/api/games/route.ts modelVersion=2 in 160.72685199975967ms
+2025-05-16 01:12:27.080 [info] Uploaded file src/app/api/games/route.ts modelVersion=2 in 160.09241400007159ms
+2025-05-16 01:12:27.228 [info] Uploaded file src/app/api/games/route.ts modelVersion=2 in 157.8339570001699ms
+2025-05-16 01:12:27.229 [info] Uploaded file src/app/api/games/route.ts modelVersion=2 in 157.04146700026467ms
+2025-05-16 01:15:20.839 [info] Handled visible editors change in 2.5594730000011623ms
+2025-05-16 01:15:22.003 [info] Uploaded file src/app/(game)/game/[gameId]/lobby/page.js modelVersion=1 in 683.1583349998109ms
+2025-05-16 01:15:22.003 [info] Handled visible editors change in 970.0533169996925ms
+2025-05-16 01:15:26.384 [info] Handled visible editors change in 0.17453399999067187ms
+2025-05-16 01:15:26.712 [info] Uploaded file src/app/(game)/join/page.js modelVersion=1 in 209.47285200003535ms
+2025-05-16 01:15:26.713 [info] Handled visible editors change in 294.5954729998484ms
+2025-05-16 01:15:28.938 [info] Handled visible editors change in 0.2266350002028048ms
+2025-05-16 01:15:29.375 [info] Uploaded file src/app/(game)/join/page.tsx modelVersion=1 in 226.66414300026372ms
+2025-05-16 01:15:29.375 [info] Handled visible editors change in 400.2602979997173ms
+2025-05-16 01:15:55.579 [info] Handled visible editors change in 0.16217199992388487ms
+2025-05-16 01:15:55.599 [info] Handled visible editors change in 0.9573139999993145ms
+2025-05-16 01:16:20.360 [info] Handled visible editors change in 0.2636509998701513ms
+2025-05-16 01:16:20.780 [info] Uploaded file src/app/join/[gameId]/page.tsx modelVersion=1 in 263.3066500001587ms
+2025-05-16 01:16:20.780 [info] Handled visible editors change in 376.6358570000157ms
+2025-05-16 01:17:01.784 [info] Synced file src/app/join/[gameId]/page.tsx modelVersion=2 in 493.80305300001055ms
+2025-05-16 01:17:02.260 [info] Synced file src/app/join/[gameId]/page.tsx modelVersion=3 in 154.3587950002402ms
+2025-05-16 01:17:02.621 [info] Synced file src/app/join/[gameId]/page.tsx modelVersion=5 in 151.8542160000652ms
+2025-05-16 01:17:02.713 [info] [ENABLED STATUS] Filesync enabled from server.
+2025-05-16 01:17:02.872 [info] Fetched fsConfig in 159.1135189998895ms
+2025-05-16 01:17:02.872 [info] FSConfig response: {"checkFilesyncHashPercent":0.004999999888241291,"rateLimiterBreakerResetTimeMs":300000,"rateLimiterRps":10,"rateLimiterBurstCapacity":50,"maxRecentUpdatesStored":100,"maxModelVersionCacheSize":100,"maxFileSizeToSyncBytes":500000,"syncRetryMaxAttempts":3,"syncRetryInitialDelayMs":20,"syncRetryTimeMultiplier":2,"fileSyncStatusMaxCacheSize":5,"successiveSyncsRequiredForReliance":5,"extraSuccessfulSyncsNeededAfterErrors":0,"bigChangeStrippingThresholdBytes":10000,"lastNUpdatesToSend":15,"fileSyncStatusTtlMs":300000,"syncDebounceMs":250,"syncUpdateThreshold":10}
+2025-05-16 01:17:02.872 [info] File sync enabled status: true
+2025-05-16 01:17:02.872 [info] Starting sync of visible tabs
+2025-05-16 01:17:02.872 [info] Synced all visible tabs in 0.1256450000219047ms
+2025-05-16 01:17:03.316 [info] Synced file src/app/join/[gameId]/page.tsx modelVersion=6 in 154.80410300008953ms
+2025-05-16 01:17:08.498 [info] Synced file src/app/join/[gameId]/page.tsx modelVersion=7 in 172.88244700012729ms
+2025-05-16 01:17:18.369 [info] Synced file src/app/join/[gameId]/page.tsx modelVersion=8 in 238.8892999999225ms
+2025-05-16 01:17:31.253 [info] Synced file src/app/join/[gameId]/page.tsx modelVersion=10 in 158.26026799995452ms
+2025-05-16 01:17:46.489 [info] Synced file src/app/join/[gameId]/page.tsx modelVersion=11 in 220.06239599967375ms
+2025-05-16 01:17:49.458 [info] Synced file src/app/join/[gameId]/page.tsx modelVersion=13 in 267.5857549998909ms
+2025-05-16 01:17:55.814 [info] Synced file src/app/join/[gameId]/page.tsx modelVersion=14 in 273.1564340000041ms
+2025-05-16 01:18:05.229 [info] [ENABLED STATUS] Filesync enabled from server.
+2025-05-16 01:18:05.231 [info] Synced file src/app/join/[gameId]/page.tsx modelVersion=15 in 176.87548300018534ms
+2025-05-16 01:18:05.434 [info] Fetched fsConfig in 205.29257299983874ms
+2025-05-16 01:18:05.435 [info] FSConfig response: {"checkFilesyncHashPercent":0.004999999888241291,"rateLimiterBreakerResetTimeMs":300000,"rateLimiterRps":10,"rateLimiterBurstCapacity":50,"maxRecentUpdatesStored":100,"maxModelVersionCacheSize":100,"maxFileSizeToSyncBytes":500000,"syncRetryMaxAttempts":3,"syncRetryInitialDelayMs":20,"syncRetryTimeMultiplier":2,"fileSyncStatusMaxCacheSize":5,"successiveSyncsRequiredForReliance":5,"extraSuccessfulSyncsNeededAfterErrors":0,"bigChangeStrippingThresholdBytes":10000,"lastNUpdatesToSend":15,"fileSyncStatusTtlMs":300000,"syncDebounceMs":250,"syncUpdateThreshold":10}
+2025-05-16 01:18:05.435 [info] File sync enabled status: true
+2025-05-16 01:18:05.435 [info] Starting sync of visible tabs
+2025-05-16 01:18:05.435 [info] Synced all visible tabs in 0.08813899988308549ms
+2025-05-16 01:18:06.257 [info] Synced file src/app/join/[gameId]/page.tsx modelVersion=16 in 320.32765300013125ms
+2025-05-16 01:18:07.890 [info] Synced file src/app/join/[gameId]/page.tsx modelVersion=17 in 166.60127199999988ms
+2025-05-16 01:49:55.819 [info] Uploaded file src/app/join/[gameId]/page.tsx modelVersion=18 in 773.5184920001775ms
+2025-05-16 01:49:56.624 [info] [ENABLED STATUS] Filesync enabled from server.
+2025-05-16 01:49:56.791 [info] Fetched fsConfig in 163.45694699976593ms
+2025-05-16 01:49:56.792 [info] FSConfig response: {"checkFilesyncHashPercent":0.004999999888241291,"rateLimiterBreakerResetTimeMs":300000,"rateLimiterRps":10,"rateLimiterBurstCapacity":50,"maxRecentUpdatesStored":100,"maxModelVersionCacheSize":100,"maxFileSizeToSyncBytes":500000,"syncRetryMaxAttempts":3,"syncRetryInitialDelayMs":20,"syncRetryTimeMultiplier":2,"fileSyncStatusMaxCacheSize":5,"successiveSyncsRequiredForReliance":5,"extraSuccessfulSyncsNeededAfterErrors":0,"bigChangeStrippingThresholdBytes":10000,"lastNUpdatesToSend":15,"fileSyncStatusTtlMs":300000,"syncDebounceMs":250,"syncUpdateThreshold":10}
+2025-05-16 01:49:56.792 [info] File sync enabled status: true
+2025-05-16 01:49:56.792 [info] Starting sync of visible tabs
+2025-05-16 01:49:56.792 [info] Synced all visible tabs in 0.3325840001925826ms

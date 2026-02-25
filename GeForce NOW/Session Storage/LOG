@@ -1,0 +1,8 @@
+2026/01/17-19:47:43.461 150eac Creating DB /home/malk/.config/GeForce NOW/Session Storage since it was missing.
+2026/01/17-19:47:43.469 150eac Reusing MANIFEST /home/malk/.config/GeForce NOW/Session Storage/MANIFEST-000001
+2026/01/17-19:48:52.610 150eac Level-0 table #5: started
+2026/01/17-19:48:52.627 150eac Level-0 table #5: 73803 bytes OK
+2026/01/17-19:48:52.628 150eac Delete type=0 #3
+2026/01/17-20:11:31.237 150ef2 Level-0 table #7: started
+2026/01/17-20:11:31.243 150ef2 Level-0 table #7: 101018 bytes OK
+2026/01/17-20:11:31.245 150ef2 Delete type=0 #4

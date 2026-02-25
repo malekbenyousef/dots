@@ -1,0 +1,111 @@
+2025-05-16 02:30:58.727 [info] CURSOR LOG: Finished creating provider!
+2025-05-16 02:34:19.458 [info] CURSOR LOG: requestId 17950dcf-9cf5-4409-8321-83792348849e  
+2025-05-16 02:34:20.310 [info] CURSOR LOG: Done streaming cpp with id 17950dcf-9cf5-4409-8321-83792348849e
+2025-05-16 02:34:20.310 [info] CPP RT LOG: Time taken for streaming cpp 873.833984375 with request 17950dcf-9cf5-4409-8321-83792348849e
+2025-05-16 02:34:20.310 [info] CPP Request Log with id 17950dcf-9cf5-4409-8321-83792348849e
+2025-05-16 02:34:20.310 [info] =======>Model output 
+
+2025-05-16 02:34:20.310 [info] =======>Debug stream time 266.87532000010833
+2025-05-16 02:34:20.310 [info] =======>Debug ttft time 81.44177799997851
+2025-05-16 02:34:20.310 [info] Average of latest 20 ttft time 81.44177799997851
+2025-05-16 02:34:20.310 [info] Average of latest 20 stream time 266.87532000010833
+2025-05-16 02:34:20.310 [info] Average of latest 20 total time NaN
+2025-05-16 02:34:20.310 [info] Average of latest 20 client time 873.833984375
+2025-05-16 02:34:20.310 [info] Average of latest 20 discrepencies NaN
+2025-05-16 02:34:20.310 [info] CPP RT LOG: All stats {"streamingtime":873.833984375,"actualTtftFromStart":692.755859375,"timeTillServerRequest":69.349853515625,"requestToTtft":623.406005859375,"totalTime":940.66796875}
+2025-05-16 02:34:26.003 [info] CURSOR LOG: requestId d8f367dd-4cbf-47ed-9e11-d3c54ff067e0  
+2025-05-16 02:34:26.454 [info] CURSOR LOG: Done streaming cpp with id d8f367dd-4cbf-47ed-9e11-d3c54ff067e0
+2025-05-16 02:34:26.454 [info] CPP RT LOG: Time taken for streaming cpp 452.407958984375 with request d8f367dd-4cbf-47ed-9e11-d3c54ff067e0
+2025-05-16 02:34:26.454 [info] CPP Request Log with id d8f367dd-4cbf-47ed-9e11-d3c54ff067e0
+2025-05-16 02:34:26.454 [info] =======>Model output 
+
+2025-05-16 02:34:26.454 [info] =======>Debug stream time 281.43267700006254
+2025-05-16 02:34:26.454 [info] =======>Debug ttft time 70.32068299991079
+2025-05-16 02:34:26.458 [info] Average of latest 20 ttft time 75.88123049994465
+2025-05-16 02:34:26.458 [info] Average of latest 20 stream time 274.15399850008544
+2025-05-16 02:34:26.458 [info] Average of latest 20 total time NaN
+2025-05-16 02:34:26.458 [info] Average of latest 20 client time 663.1209716796875
+2025-05-16 02:34:26.458 [info] Average of latest 20 discrepencies NaN
+2025-05-16 02:34:26.458 [info] CPP RT LOG: All stats {"streamingtime":452.407958984375,"actualTtftFromStart":259.349609375,"timeTillServerRequest":54.483642578125,"requestToTtft":204.865966796875,"totalTime":506.828125}
+2025-05-16 02:49:17.889 [info] CURSOR LOG: requestId b1ac9b5e-2594-4fe7-8a29-0ab929af632d  
+2025-05-16 02:49:18.138 [info] CURSOR LOG: Error in streaming cpp (connect error) [canceled] This operation was aborted
+2025-05-16 02:49:18.200 [info] CURSOR LOG: requestId 6ed0535e-900e-43ae-b080-c73cd4ff0eb5  
+2025-05-16 02:49:18.391 [info] CURSOR LOG: Error in streaming cpp (connect error) [canceled] This operation was aborted
+2025-05-16 02:49:18.442 [info] CURSOR LOG: requestId bcfee986-e132-41af-a209-70be5a1662f3  
+2025-05-16 02:49:18.635 [info] CURSOR LOG: Error in streaming cpp (connect error) [canceled] This operation was aborted
+2025-05-16 02:49:18.685 [info] CURSOR LOG: requestId 3c5bad63-60e8-4efe-9373-5943da1e8fc6  
+2025-05-16 02:49:18.930 [info] CURSOR LOG: Error in streaming cpp (connect error) [canceled] This operation was aborted
+2025-05-16 02:49:18.999 [info] CURSOR LOG: requestId d56f011f-d3c0-46dc-99fa-64d7fbe7a071  
+2025-05-16 02:49:19.442 [info] CURSOR LOG: Done streaming cpp with id d56f011f-d3c0-46dc-99fa-64d7fbe7a071
+2025-05-16 02:49:19.443 [info] CPP RT LOG: Time taken for streaming cpp 450.783447265625 with request d56f011f-d3c0-46dc-99fa-64d7fbe7a071
+2025-05-16 02:49:19.443 [info] CPP Request Log with id d56f011f-d3c0-46dc-99fa-64d7fbe7a071
+2025-05-16 02:49:19.443 [info] =======>Model output 
+
+2025-05-16 02:49:19.443 [info] =======>Debug stream time 244.91818200000853
+2025-05-16 02:49:19.443 [info] =======>Debug ttft time 66.60339500001282
+2025-05-16 02:49:19.443 [info] Average of latest 20 ttft time 72.78861866663404
+2025-05-16 02:49:19.444 [info] Average of latest 20 stream time 264.40872633339313
+2025-05-16 02:49:19.444 [info] Average of latest 20 total time NaN
+2025-05-16 02:49:19.444 [info] Average of latest 20 client time 592.341796875
+2025-05-16 02:49:19.444 [info] Average of latest 20 discrepencies NaN
+2025-05-16 02:49:19.444 [info] CPP RT LOG: All stats {"streamingtime":450.783447265625,"actualTtftFromStart":280.34912109375,"timeTillServerRequest":63.102294921875,"requestToTtft":217.246826171875,"totalTime":513.598388671875}
+2025-05-16 02:49:20.031 [info] CURSOR LOG: requestId 91b1b502-384f-42cd-ad27-e46a9d1c3f01  
+2025-05-16 02:49:20.244 [info] CURSOR LOG: Error in streaming cpp (connect error) [canceled] This operation was aborted
+2025-05-16 02:49:20.294 [info] CURSOR LOG: requestId dc77c532-8119-43be-b502-859cef6eb080  
+2025-05-16 02:49:20.718 [info] CURSOR LOG: Done streaming cpp with id dc77c532-8119-43be-b502-859cef6eb080
+2025-05-16 02:49:20.718 [info] CPP RT LOG: Time taken for streaming cpp 425.090087890625 with request dc77c532-8119-43be-b502-859cef6eb080
+2025-05-16 02:49:20.718 [info] CPP Request Log with id dc77c532-8119-43be-b502-859cef6eb080
+2025-05-16 02:49:20.718 [info] =======>Model output 
+
+2025-05-16 02:49:20.718 [info] =======>Debug stream time 255.3641290000087
+2025-05-16 02:49:20.718 [info] =======>Debug ttft time 63.26166699999885
+2025-05-16 02:49:20.722 [info] Average of latest 20 ttft time 70.40688074997524
+2025-05-16 02:49:20.722 [info] Average of latest 20 stream time 262.147577000047
+2025-05-16 02:49:20.722 [info] Average of latest 20 total time NaN
+2025-05-16 02:49:20.726 [info] Average of latest 20 client time 550.5288696289062
+2025-05-16 02:49:20.726 [info] Average of latest 20 discrepencies NaN
+2025-05-16 02:49:20.726 [info] CPP RT LOG: All stats {"streamingtime":425.090087890625,"actualTtftFromStart":223.806640625,"timeTillServerRequest":50.94580078125,"requestToTtft":172.86083984375,"totalTime":475.995849609375}
+2025-05-16 02:49:21.029 [info] CURSOR LOG: requestId 8f0ded3d-4bce-4ac7-9def-a2853eb126a7  
+2025-05-16 02:49:21.402 [info] CURSOR LOG: Done streaming cpp with id 8f0ded3d-4bce-4ac7-9def-a2853eb126a7
+2025-05-16 02:49:21.402 [info] CPP RT LOG: Time taken for streaming cpp 373.50146484375 with request 8f0ded3d-4bce-4ac7-9def-a2853eb126a7
+2025-05-16 02:49:21.402 [info] CPP Request Log with id 8f0ded3d-4bce-4ac7-9def-a2853eb126a7
+2025-05-16 02:49:21.402 [info] =======>Model output 
+
+2025-05-16 02:49:21.402 [info] =======>Debug stream time 202.25611000000208
+2025-05-16 02:49:21.402 [info] =======>Debug ttft time 63.023709999994026
+2025-05-16 02:49:21.402 [info] Average of latest 20 ttft time 68.930246599979
+2025-05-16 02:49:21.402 [info] Average of latest 20 stream time 250.16928360003803
+2025-05-16 02:49:21.402 [info] Average of latest 20 total time NaN
+2025-05-16 02:49:21.402 [info] Average of latest 20 client time 515.123388671875
+2025-05-16 02:49:21.402 [info] Average of latest 20 discrepencies NaN
+2025-05-16 02:49:21.402 [info] CPP RT LOG: All stats {"streamingtime":373.50146484375,"actualTtftFromStart":222.686279296875,"timeTillServerRequest":53.253662109375,"requestToTtft":169.4326171875,"totalTime":426.716552734375}
+2025-05-16 02:49:21.907 [info] CURSOR LOG: requestId 1cdcc5e6-f9e3-41d2-b10b-c478b3df2ec4  
+2025-05-16 02:49:22.193 [info] CURSOR LOG: Done streaming cpp with id 1cdcc5e6-f9e3-41d2-b10b-c478b3df2ec4
+2025-05-16 02:49:22.193 [info] CPP RT LOG: Time taken for streaming cpp 286.07373046875 with request 1cdcc5e6-f9e3-41d2-b10b-c478b3df2ec4
+2025-05-16 02:49:22.193 [info] CPP Request Log with id 1cdcc5e6-f9e3-41d2-b10b-c478b3df2ec4
+2025-05-16 02:49:22.193 [info] =======>Model output 
+
+2025-05-16 02:49:22.193 [info] =======>Debug stream time 117.23735099995974
+2025-05-16 02:49:22.193 [info] =======>Debug ttft time 55.51362900005188
+2025-05-16 02:49:22.195 [info] Average of latest 20 ttft time 66.69414366665781
+2025-05-16 02:49:22.195 [info] Average of latest 20 stream time 228.01396150002498
+2025-05-16 02:49:22.195 [info] Average of latest 20 total time NaN
+2025-05-16 02:49:22.195 [info] Average of latest 20 client time 476.9484456380208
+2025-05-16 02:49:22.195 [info] Average of latest 20 discrepencies NaN
+2025-05-16 02:49:22.195 [info] CPP RT LOG: All stats {"streamingtime":286.07373046875,"actualTtftFromStart":222.919189453125,"timeTillServerRequest":51.532958984375,"requestToTtft":171.38623046875,"totalTime":337.57177734375}
+2025-05-16 02:49:33.794 [info] CURSOR LOG: requestId a90007e7-c40a-4fd7-9708-74c0b6c61d57  
+2025-05-16 02:49:33.798 [info] CURSOR LOG: Error in streaming cpp (connect error) [canceled] This operation was aborted
+2025-05-16 02:49:40.254 [info] CURSOR LOG: requestId c005743a-9284-49cc-a3a2-58823d3cd167  
+2025-05-16 02:49:40.537 [info] CURSOR LOG: Done streaming cpp with id c005743a-9284-49cc-a3a2-58823d3cd167
+2025-05-16 02:49:40.537 [info] CPP RT LOG: Time taken for streaming cpp 283.3876953125 with request c005743a-9284-49cc-a3a2-58823d3cd167
+2025-05-16 02:49:40.537 [info] CPP Request Log with id c005743a-9284-49cc-a3a2-58823d3cd167
+2025-05-16 02:49:40.537 [info] =======>Model output 
+
+2025-05-16 02:49:40.537 [info] =======>Debug stream time 108.96796999999788
+2025-05-16 02:49:40.537 [info] =======>Debug ttft time 55.28055599995423
+2025-05-16 02:49:40.537 [info] Average of latest 20 ttft time 65.06363114284302
+2025-05-16 02:49:40.537 [info] Average of latest 20 stream time 211.0073912857354
+2025-05-16 02:49:40.537 [info] Average of latest 20 total time NaN
+2025-05-16 02:49:40.537 [info] Average of latest 20 client time 449.29690987723217
+2025-05-16 02:49:40.537 [info] Average of latest 20 discrepencies NaN
+2025-05-16 02:49:40.537 [info] CPP RT LOG: All stats {"streamingtime":283.3876953125,"actualTtftFromStart":233.67431640625,"timeTillServerRequest":52.995849609375,"requestToTtft":180.678466796875,"totalTime":336.357421875}

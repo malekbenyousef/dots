@@ -1,0 +1,41 @@
+2025-05-16 00:14:38.482 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-vscode.vscode-selfhost-test-provider' wants API proposal 'attributableCoverage' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-05-16 00:14:38.482 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-toolsai.datawrangler' wants API proposal 'debugFocus' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-05-16 00:14:38.483 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-python.python' wants API proposal 'contribIssueReporter' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-05-16 00:14:38.483 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-python.debugpy' wants API proposal 'contribIssueReporter' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-05-16 00:14:38.483 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-azuretools.vscode-azure-github-copilot' wants API proposal 'lmTools' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-05-16 00:14:38.483 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-vscode.cpptools' wants API proposal 'lmTools' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-05-16 00:14:38.484 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'vscjava.vscode-java-pack' wants API proposal 'lmTools' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-05-16 00:14:38.484 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'apidev.azure-api-center' wants API proposal 'chatParticipant' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-05-16 00:14:38.484 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'apidev.azure-api-center' wants API proposal 'languageModels' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-05-16 00:14:38.484 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'anysphere.remote-wsl' wants API proposal 'cursorTracing' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-05-16 00:14:38.485 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'anysphere.remote-ssh' wants API proposal 'cursorTracing' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-05-16 00:14:38.485 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'anysphere.remote-containers' wants API proposal 'cursorTracing' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-05-16 00:14:38.485 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'anysphere.remote-tunnels' wants API proposal 'cursorTracing' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-05-16 00:14:38.485 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'anysphere.cpptools' wants API proposal 'cursorTracing' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-05-16 00:14:38.485 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'anysphere.cursorpyright' wants API proposal 'cursorTracing' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-05-16 00:14:38.521 [warning] Missing property "modes" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-05-16 00:14:38.521 [warning] Missing property "modes2" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-05-16 00:14:38.521 [warning] Missing property "modes3" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-05-16 00:14:38.522 [warning] Missing property "explicitEnableOrDisable" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-05-16 00:14:38.522 [warning] Missing property "lastBackgroundBugbotAt" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-05-16 00:14:38.522 [warning] Missing property "cppConfig" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2025-05-16 00:14:39.075 [info] Started local extension host with pid 791822.
+2025-05-16 00:14:41.400 [error] [Extension Host] (node:791822) ExperimentalWarning: Use `importAttributes` instead of `importAssertions`
+(Use `exe --trace-warnings ...` to show where the warning was created)
+2025-05-16 00:14:42.288 [error] Bundled Anysphere extension 'anysphere.remote-ssh' not found
+2025-05-16 00:14:42.290 [error] Bundled Anysphere extension 'anysphere.remote-wsl' not found
+2025-05-16 00:14:42.291 [error] Bundled Anysphere extension 'anysphere.remote-containers' not found
+2025-05-16 00:14:44.143 [info] [perf] Render performance baseline is 186ms
+2025-05-16 00:15:09.310 [error] [canceled] This operation was aborted: ConnectError: [canceled] This operation was aborted
+    at t (vscode-file://vscode-app/tmp/.mount_CursorNWVjU5/usr/share/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:2510:204519)
+    at async Object.countTokens (vscode-file://vscode-app/tmp/.mount_CursorNWVjU5/usr/share/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:97:15148)
+    at async sui.updateTokenCount (vscode-file://vscode-app/tmp/.mount_CursorNWVjU5/usr/share/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:3168:4766) [canceled] This operation was aborted
+2025-05-16 00:15:09.564 [error] [composer] No composer data handle found: Error: [composer] No composer data handle found
+    at Xr.updateComposerDataSetStore (vscode-file://vscode-app/tmp/.mount_CursorNWVjU5/usr/share/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:598:120643)
+    at vscode-file://vscode-app/tmp/.mount_CursorNWVjU5/usr/share/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:47:87367
+    at GT (vscode-file://vscode-app/tmp/.mount_CursorNWVjU5/usr/share/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:47:87121)
+    at s.value (vscode-file://vscode-app/tmp/.mount_CursorNWVjU5/usr/share/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:47:87356)
+    at sui.updateTokenCount (vscode-file://vscode-app/tmp/.mount_CursorNWVjU5/usr/share/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:3168:5280) [composer] No composer data handle found
+2025-05-16 01:33:49.400 [warning] [File Watcher (node.js)] Watcher shutdown because watched path got deleted
+2025-05-16 01:51:46.531 [info] Extension host (LocalProcess pid: 791822) is unresponsive.
+2025-05-16 01:51:46.563 [info] Extension host (LocalProcess pid: 791822) is responsive.

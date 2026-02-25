@@ -1,0 +1,1 @@
+[{"action":{"type":"allow"},"condition":{"initiatorDomains":["advertape.net"]},"id":1,"priority":100}]

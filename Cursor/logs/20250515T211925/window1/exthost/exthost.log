@@ -1,0 +1,167 @@
+2025-05-15 21:19:29.341 [info] Extension host with pid 704564 started
+2025-05-15 21:19:29.341 [info] Skipping acquiring lock for /home/malk/.config/Cursor/User/workspaceStorage/e1e41dff7f5604cbb441f763ac66392e.
+2025-05-15 21:19:29.385 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2025-05-15 21:19:29.399 [info] ExtensionService#_doActivateExtension vscode.npm, startup: true, activationEvent: 'workspaceContains:package.json'
+2025-05-15 21:19:29.448 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2025-05-15 21:19:29.510 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2025-05-15 21:19:29.649 [info] Eager extensions activated
+2025-05-15 21:19:29.692 [info] ExtensionService#_doActivateExtension anysphere.cursor-always-local, startup: false, activationEvent: 'onStartupFinished'
+2025-05-15 21:19:29.903 [info] ExtensionService#_doActivateExtension anysphere.cursor-retrieval, startup: false, activationEvent: 'onStartupFinished'
+2025-05-15 21:19:30.103 [info] ExtensionService#_doActivateExtension anysphere.cursor-shadow-workspace, startup: false, activationEvent: 'onStartupFinished'
+2025-05-15 21:19:30.169 [info] ExtensionService#_doActivateExtension anysphere.cursor-tokenize, startup: false, activationEvent: 'onStartupFinished'
+2025-05-15 21:19:30.324 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2025-05-15 21:19:30.328 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2025-05-15 21:19:30.417 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2025-05-15 21:19:30.579 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2025-05-15 21:19:34.704 [info] ExtensionService#_doActivateExtension vscode.configuration-editing, startup: false, activationEvent: 'onLanguage:json'
+2025-05-15 21:19:34.718 [info] ExtensionService#_doActivateExtension vscode.extension-editing, startup: false, activationEvent: 'onLanguage:json'
+2025-05-15 21:19:34.734 [info] ExtensionService#_doActivateExtension vscode.json-language-features, startup: false, activationEvent: 'onLanguage:json'
+2025-05-15 21:30:39.346 [info] ExtensionService#_doActivateExtension vscode.markdown-language-features, startup: false, activationEvent: 'onLanguage:markdown'
+2025-05-15 21:30:58.709 [info] ExtensionService#_doActivateExtension vscode.typescript-language-features, startup: false, activationEvent: 'onLanguage:typescript'
+2025-05-15 21:35:09.967 [info] ExtensionService#_doActivateExtension vscode.markdown-math, startup: false, activationEvent: 'api', root cause: vscode.markdown-language-features
+2025-05-15 22:47:39.544 [error] Error: <semantic> TypeScript Server Error (5.7.2)
+Debug Failure. False expression.
+Error: Debug Failure. False expression.
+    at acquireOrUpdateDocument (/tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/extensions/node_modules/typescript/lib/typescript.js:142602:15)
+    at Object.updateDocumentWithKey (/tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/extensions/node_modules/typescript/lib/typescript.js:142553:12)
+    at Object.getOrCreateSourceFileByPath [as getSourceFileByPath] (/tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/extensions/node_modules/typescript/lib/typescript.js:151540:37)
+    at tryReuseStructureFromOldProgram (/tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/extensions/node_modules/typescript/lib/typescript.js:126281:59)
+    at createProgram (/tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/extensions/node_modules/typescript/lib/typescript.js:125676:23)
+    at synchronizeHostDataWorker (/tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/extensions/node_modules/typescript/lib/typescript.js:151478:15)
+    at synchronizeHostData (/tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/extensions/node_modules/typescript/lib/typescript.js:151373:7)
+    at Object.getProgram (/tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/extensions/node_modules/typescript/lib/typescript.js:151555:5)
+    at InferredProject2.updateGraphWorker (/tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/extensions/node_modules/typescript/lib/typescript.js:186505:41)
+    at InferredProject2.updateGraph (/tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/extensions/node_modules/typescript/lib/typescript.js:186340:32)
+    at _ProjectService.assignOrphanScriptInfoToInferredProject (/tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/extensions/node_modules/typescript/lib/typescript.js:189093:13)
+    at _ProjectService.assignProjectToOpenedScriptInfo (/tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/extensions/node_modules/typescript/lib/typescript.js:190741:12)
+    at /tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/extensions/node_modules/typescript/lib/typescript.js:191270:27
+    at Array.forEach (<anonymous>)
+    at _ProjectService.applyChangesInOpenFiles (/tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/extensions/node_modules/typescript/lib/typescript.js:191267:56)
+    at updateOpen (/tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/extensions/node_modules/typescript/lib/typescript.js:192499:29)
+    at /tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/extensions/node_modules/typescript/lib/typescript.js:195218:15
+    at IpcIOSession.executeWithRequestId (/tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/extensions/node_modules/typescript/lib/typescript.js:195207:14)
+    at IpcIOSession.executeCommand (/tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/extensions/node_modules/typescript/lib/typescript.js:195216:29)
+    at IpcIOSession.onMessage (/tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/extensions/node_modules/typescript/lib/typescript.js:195264:68)
+    at process.<anonymous> (/tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/extensions/node_modules/typescript/lib/_tsserver.js:525:14)
+    at process.emit (node:events:518:28)
+    at emit (node:internal/child_process:950:14)
+    at process.processTicksAndRejections (node:internal/process/task_queues:83:21)
+	at n.create (/tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/extensions/typescript-language-features/dist/extension.js:3:486351)
+	at y.dispatchResponse (/tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/extensions/typescript-language-features/dist/extension.js:3:480321)
+	at y.dispatchMessage (/tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/extensions/typescript-language-features/dist/extension.js:3:479119)
+	at ChildProcess.<anonymous> (/tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/extensions/typescript-language-features/dist/extension.js:3:478612)
+	at ChildProcess.emit (node:events:518:28)
+	at emit (node:internal/child_process:950:14)
+	at process.processTicksAndRejections (node:internal/process/task_queues:83:21)
+2025-05-15 22:47:39.549 [error] Error: <semantic> TypeScript Server Error (5.7.2)
+Debug Failure. False expression.
+Error: Debug Failure. False expression.
+    at acquireOrUpdateDocument (/tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/extensions/node_modules/typescript/lib/typescript.js:142602:15)
+    at Object.updateDocumentWithKey (/tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/extensions/node_modules/typescript/lib/typescript.js:142553:12)
+    at Object.getOrCreateSourceFileByPath [as getSourceFileByPath] (/tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/extensions/node_modules/typescript/lib/typescript.js:151540:37)
+    at tryReuseStructureFromOldProgram (/tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/extensions/node_modules/typescript/lib/typescript.js:126281:59)
+    at createProgram (/tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/extensions/node_modules/typescript/lib/typescript.js:125676:23)
+    at synchronizeHostDataWorker (/tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/extensions/node_modules/typescript/lib/typescript.js:151478:15)
+    at synchronizeHostData (/tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/extensions/node_modules/typescript/lib/typescript.js:151373:7)
+    at Object.getProgram (/tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/extensions/node_modules/typescript/lib/typescript.js:151555:5)
+    at InferredProject2.updateGraphWorker (/tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/extensions/node_modules/typescript/lib/typescript.js:186505:41)
+    at InferredProject2.updateGraph (/tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/extensions/node_modules/typescript/lib/typescript.js:186340:32)
+    at _ProjectService.assignOrphanScriptInfoToInferredProject (/tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/extensions/node_modules/typescript/lib/typescript.js:189093:13)
+    at _ProjectService.assignProjectToOpenedScriptInfo (/tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/extensions/node_modules/typescript/lib/typescript.js:190741:12)
+    at /tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/extensions/node_modules/typescript/lib/typescript.js:191270:27
+    at Array.forEach (<anonymous>)
+    at _ProjectService.applyChangesInOpenFiles (/tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/extensions/node_modules/typescript/lib/typescript.js:191267:56)
+    at updateOpen (/tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/extensions/node_modules/typescript/lib/typescript.js:192499:29)
+    at /tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/extensions/node_modules/typescript/lib/typescript.js:195218:15
+    at IpcIOSession.executeWithRequestId (/tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/extensions/node_modules/typescript/lib/typescript.js:195207:14)
+    at IpcIOSession.executeCommand (/tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/extensions/node_modules/typescript/lib/typescript.js:195216:29)
+    at IpcIOSession.onMessage (/tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/extensions/node_modules/typescript/lib/typescript.js:195264:68)
+    at process.<anonymous> (/tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/extensions/node_modules/typescript/lib/_tsserver.js:525:14)
+    at process.emit (node:events:518:28)
+    at emit (node:internal/child_process:950:14)
+    at process.processTicksAndRejections (node:internal/process/task_queues:83:21)
+	at n.create (/tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/extensions/typescript-language-features/dist/extension.js:3:486351)
+	at y.dispatchResponse (/tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/extensions/typescript-language-features/dist/extension.js:3:480321)
+	at y.dispatchMessage (/tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/extensions/typescript-language-features/dist/extension.js:3:479119)
+	at ChildProcess.<anonymous> (/tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/extensions/typescript-language-features/dist/extension.js:3:478612)
+	at ChildProcess.emit (node:events:518:28)
+	at emit (node:internal/child_process:950:14)
+	at process.processTicksAndRejections (node:internal/process/task_queues:83:21)
+2025-05-15 23:16:12.444 [info] Extension host terminating: renderer closed the MessagePort
+2025-05-15 23:16:12.563 [error] Canceled: Canceled
+	at new aEt (file:///tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:44:111661)
+	at IK.U (file:///tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:44:116296)
+	at n.<computed>.a.charCodeAt.n.<computed> (file:///tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:44:113788)
+	at xY.g (file:///tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:135:32527)
+	at xY.executeCommand (file:///tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:135:32031)
+	at e.registerCommand.description (file:///tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:135:31361)
+	at xY.h (file:///tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:135:33048)
+	at xY.g (file:///tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:135:32124)
+	at xY.executeCommand (file:///tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:135:32031)
+	at Object.executeCommand (file:///tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:177:42481)
+	at L3.N [as value] (/tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/extensions/git/dist/main.js:4:978108)
+	at C.B (file:///tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:2385)
+	at C (file:///tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:2455)
+	at C.fire (file:///tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:2672)
+	at Object.f [as dispose] (/tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/extensions/git/dist/main.js:4:999684)
+	at /tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/extensions/git/dist/main.js:4:1005806
+	at Array.forEach (<anonymous>)
+	at C.dispose (/tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/extensions/git/dist/main.js:4:1005792)
+	at XG.<anonymous> (file:///tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:128:20157)
+	at XG.dispose (file:///tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:128:20253)
+	at XG.<anonymous> (/tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/extensions/git/dist/main.js:4:980587)
+	at XG.dispose (file:///tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:128:20253)
+	at Hs (file:///tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:27:706)
+	at file:///tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:139:15363
+	at file:///tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:27:1017
+	at Object.dispose (file:///tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:10:708)
+	at Jie.eb (file:///tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:139:12144)
+	at file:///tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:139:10098
+	at Array.map (<anonymous>)
+	at Jie.$ (file:///tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:139:10086)
+	at Jie.terminate (file:///tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:139:10329)
+	at fvt.terminate (file:///tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:140:1435)
+	at Gr (file:///tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:195:15173)
+	at MessagePortMain.<anonymous> (file:///tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:195:11701)
+	at MessagePortMain.emit (node:events:518:28)
+	at MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:2949) setContext undefined
+2025-05-15 23:16:12.563 [error] Canceled: Canceled
+	at new aEt (file:///tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:44:111661)
+	at IK.U (file:///tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:44:116296)
+	at n.<computed>.a.charCodeAt.n.<computed> (file:///tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:44:113788)
+	at xY.g (file:///tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:135:32527)
+	at xY.executeCommand (file:///tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:135:32031)
+	at e.registerCommand.description (file:///tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:135:31361)
+	at xY.h (file:///tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:135:33048)
+	at xY.g (file:///tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:135:32124)
+	at xY.executeCommand (file:///tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:135:32031)
+	at Object.executeCommand (file:///tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:177:42481)
+	at set hasGitHubRepositories (/tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/extensions/github/dist/extension.js:4:328629)
+	at /tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/extensions/github/dist/extension.js:4:329588
+	at L3.value (/tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/extensions/git/dist/main.js:4:1096223)
+	at C.B (file:///tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:2385)
+	at C (file:///tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:2455)
+	at C.fire (file:///tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:2672)
+	at Object.f [as dispose] (/tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/extensions/git/dist/main.js:4:999684)
+	at /tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/extensions/git/dist/main.js:4:1005806
+	at Array.forEach (<anonymous>)
+	at C.dispose (/tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/extensions/git/dist/main.js:4:1005792)
+	at XG.<anonymous> (file:///tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:128:20157)
+	at XG.dispose (file:///tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:128:20253)
+	at XG.<anonymous> (/tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/extensions/git/dist/main.js:4:980587)
+	at XG.dispose (file:///tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:128:20253)
+	at Hs (file:///tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:27:706)
+	at file:///tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:139:15363
+	at file:///tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:27:1017
+	at Object.dispose (file:///tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:10:708)
+	at Jie.eb (file:///tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:139:12144)
+	at file:///tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:139:10098
+	at Array.map (<anonymous>)
+	at Jie.$ (file:///tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:139:10086)
+	at Jie.terminate (file:///tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:139:10329)
+	at fvt.terminate (file:///tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:140:1435)
+	at Gr (file:///tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:195:15173)
+	at MessagePortMain.<anonymous> (file:///tmp/.mount_CursorfrO6LG/usr/share/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:195:11701)
+	at MessagePortMain.emit (node:events:518:28)
+	at MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:2949) setContext undefined
+2025-05-15 23:16:12.568 [info] Extension host with pid 704564 exiting with code 0

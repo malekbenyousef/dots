@@ -1,0 +1,6 @@
+file:///home/malk/projects/quizgame/.env.local {"mtime":1747352601356,"ctime":1747335837386,"size":289,"etag":"3e8hb1g3n9a","orphaned":false,"typeId":""}
+NEXTAUTH_URL=http://localhost:3000
+NEXTAUTH_SECRET=your-secret-key-here # Replace with a secure secret key 
+
+
+NEXT_PUBLIC_HOST=http://192.168.1.108:3000

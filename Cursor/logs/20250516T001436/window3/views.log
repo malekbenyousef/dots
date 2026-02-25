@@ -1,0 +1,14 @@
+2025-05-16 02:30:51.639 [info] Added views:outline in workbench.view.explorer
+2025-05-16 02:30:51.639 [info] Added views:workbench.view.search in workbench.view.search
+2025-05-16 02:30:51.639 [info] Added views:workbench.scm in workbench.view.scm
+2025-05-16 02:30:51.639 [info] Added views:workbench.panel.markers.view in workbench.panel.markers
+2025-05-16 02:30:51.639 [info] Added views:workbench.panel.output in workbench.panel.output
+2025-05-16 02:30:51.639 [info] Added views:terminal in terminal
+2025-05-16 02:30:51.639 [info] Added views:workbench.views.bugbot in workbench.view.bugbot
+2025-05-16 02:30:51.639 [info] Added views:timeline in workbench.view.explorer
+2025-05-16 02:30:51.639 [info] Added views:workbench.panel.aichat.view.e354de1a-a461-4bc0-89ca-3df3a689b349 in workbench.panel.aichat.c10ebac7-8903-40f1-a951-e35606bd4bce
+2025-05-16 02:30:51.639 [info] Added views:workbench.explorer.fileView in workbench.view.explorer
+2025-05-16 02:30:52.312 [info] Added views:workbench.debug.welcome in workbench.view.debug
+2025-05-16 02:30:54.661 [info] Added views:workbench.panel.repl.view in workbench.panel.repl
+2025-05-16 02:30:57.442 [info] Added views:~remote.forwardedPorts in ~remote.forwardedPortsContainer
+2025-05-16 02:30:58.560 [info] Added views:workbench.scm.history in workbench.view.scm

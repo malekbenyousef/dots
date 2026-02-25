@@ -1,0 +1,20 @@
+2025-05-16 01:52:21.531 [error] Failed to check if file sync is enabled for user {}
+2025-05-16 01:52:21.531 [error] Failed to fetch fsConfig File sync is disabled
+2025-05-16 01:52:21.531 [error] Failed to fetch fsConfig File sync is disabled
+2025-05-16 01:52:21.531 [info] [registerEventListeners] Registering event listeners
+2025-05-16 01:52:22.419 [info] [ENABLED STATUS] Filesync enabled from server.
+2025-05-16 01:52:22.585 [info] Fetched fsConfig in 164.34400199999982ms
+2025-05-16 01:52:22.585 [info] FSConfig response: {"checkFilesyncHashPercent":0.004999999888241291,"rateLimiterBreakerResetTimeMs":300000,"rateLimiterRps":10,"rateLimiterBurstCapacity":50,"maxRecentUpdatesStored":100,"maxModelVersionCacheSize":100,"maxFileSizeToSyncBytes":500000,"syncRetryMaxAttempts":3,"syncRetryInitialDelayMs":20,"syncRetryTimeMultiplier":2,"fileSyncStatusMaxCacheSize":5,"successiveSyncsRequiredForReliance":5,"extraSuccessfulSyncsNeededAfterErrors":0,"bigChangeStrippingThresholdBytes":10000,"lastNUpdatesToSend":15,"fileSyncStatusTtlMs":300000,"syncDebounceMs":250,"syncUpdateThreshold":10}
+2025-05-16 01:52:23.461 [info] [ENABLED STATUS] Filesync enabled from server.
+2025-05-16 01:52:24.012 [info] Fetched fsConfig in 550.0964509999994ms
+2025-05-16 01:52:24.012 [info] FSConfig response: {"checkFilesyncHashPercent":0.004999999888241291,"rateLimiterBreakerResetTimeMs":300000,"rateLimiterRps":10,"rateLimiterBurstCapacity":50,"maxRecentUpdatesStored":100,"maxModelVersionCacheSize":100,"maxFileSizeToSyncBytes":500000,"syncRetryMaxAttempts":3,"syncRetryInitialDelayMs":20,"syncRetryTimeMultiplier":2,"fileSyncStatusMaxCacheSize":5,"successiveSyncsRequiredForReliance":5,"extraSuccessfulSyncsNeededAfterErrors":0,"bigChangeStrippingThresholdBytes":10000,"lastNUpdatesToSend":15,"fileSyncStatusTtlMs":300000,"syncDebounceMs":250,"syncUpdateThreshold":10}
+2025-05-16 01:52:24.013 [info] File sync enabled status: true
+2025-05-16 01:52:24.013 [info] Starting sync of visible tabs
+2025-05-16 01:52:24.177 [info] Uploaded file src/app/join/[gameId]/page.tsx modelVersion=1 in 161.91715699999986ms
+2025-05-16 01:52:24.178 [info] Synced all visible tabs in 165.96690300000046ms
+2025-05-16 01:52:24.311 [info] Starting sync of visible tabs
+2025-05-16 01:52:24.473 [info] Uploaded file src/app/join/[gameId]/page.tsx modelVersion=1 in 160.48247699999956ms
+2025-05-16 01:52:24.473 [info] Synced all visible tabs in 163.20230600000104ms
+2025-05-16 01:52:24.476 [info] [ENABLED STATUS] Filesync enabled from server.
+2025-05-16 01:52:24.639 [info] Fetched fsConfig in 163.10368999999992ms
+2025-05-16 01:52:24.639 [info] FSConfig response: {"checkFilesyncHashPercent":0.004999999888241291,"rateLimiterBreakerResetTimeMs":300000,"rateLimiterRps":10,"rateLimiterBurstCapacity":50,"maxRecentUpdatesStored":100,"maxModelVersionCacheSize":100,"maxFileSizeToSyncBytes":500000,"syncRetryMaxAttempts":3,"syncRetryInitialDelayMs":20,"syncRetryTimeMultiplier":2,"fileSyncStatusMaxCacheSize":5,"successiveSyncsRequiredForReliance":5,"extraSuccessfulSyncsNeededAfterErrors":0,"bigChangeStrippingThresholdBytes":10000,"lastNUpdatesToSend":15,"fileSyncStatusTtlMs":300000,"syncDebounceMs":250,"syncUpdateThreshold":10}

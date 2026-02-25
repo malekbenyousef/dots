@@ -1,0 +1,334 @@
+2025-05-16 01:52:21.531 [info] Creating Indexing Repo client:  https://repo42.cursor.sh
+2025-05-16 01:52:21.531 [info] Creating repo client with backend url: https://repo42.cursor.sh
+2025-05-16 01:52:21.531 [info] Using existing keys for an index
+2025-05-16 01:52:21.531 [info] InternalRepoInfo constructor with preferredEmbeddingModel 0
+2025-05-16 01:52:21.531 [info] Setting global status from status tracker: synced
+2025-05-16 01:52:21.531 [info] Doing a startup handshake.
+2025-05-16 01:52:22.046 [info] Finished computing merkle tree in 237.0394840000008 ms.
+2025-05-16 01:52:22.055 [info] Doing the initial handshake with hash: 07755c8a754f219a656eb28bc7408970c798a94d8b872eb94fddbee441c94806
+2025-05-16 01:52:22.067 [info] Computed simhash vector of length: 256
+2025-05-16 01:52:22.067 [info] Path key hash: 02a1ab9eadb58996cfcb9b108e200f801a8cf8dc8d6b10b24d19506079ebde77
+2025-05-16 01:52:22.067 [info] Handshake start
+2025-05-16 01:52:22.731 [info] Handshake timing: 671.3669609999997, response: {"status":"STATUS_SUCCESS","codebases":[{"codebaseId":"4f4fa747-b2e5-4658-94b0-c7fb1982a2f2","status":"STATUS_UP_TO_DATE"}]}
+2025-05-16 01:52:22.731 [info] Handshake result: {"status":"STATUS_SUCCESS","codebases":[{"codebaseId":"4f4fa747-b2e5-4658-94b0-c7fb1982a2f2","status":"STATUS_UP_TO_DATE"}]}
+2025-05-16 01:52:22.732 [info] Starting fast remote sync.
+2025-05-16 01:52:22.736 [info] Total num embeddable files: 50
+2025-05-16 01:52:22.763 [info] Root hash: 07755c8a754f219a656eb28bc7408970c798a94d8b872eb94fddbee441c94806
+2025-05-16 01:52:22.767 [info] Finishing sync (hasUpdates: false, isErr: false)
+2025-05-16 01:52:22.934 [info] Finished indexing repository.
+2025-05-16 01:52:22.934 [info] Indexing job successfully done or aborted.
+2025-05-16 01:52:23.309 [info] Creating Indexing Repo client:  https://repo42.cursor.sh
+2025-05-16 01:52:23.309 [info] Creating repo client with backend url: https://repo42.cursor.sh
+2025-05-16 01:52:23.310 [info] multiCodebaseIndexingJob dispose
+2025-05-16 01:52:23.310 [info] Aborting indexing job.
+2025-05-16 01:52:23.310 [info] Using existing keys for an index
+2025-05-16 01:52:23.310 [info] InternalRepoInfo constructor with preferredEmbeddingModel 0
+2025-05-16 01:52:23.313 [info] Setting global status from status tracker: synced
+2025-05-16 01:52:23.313 [info] Doing a startup handshake.
+2025-05-16 01:52:23.333 [info] Finished computing merkle tree in 12.859805000000051 ms.
+2025-05-16 01:52:23.334 [info] Doing the initial handshake with hash: 07755c8a754f219a656eb28bc7408970c798a94d8b872eb94fddbee441c94806
+2025-05-16 01:52:23.340 [info] Computed simhash vector of length: 256
+2025-05-16 01:52:23.341 [info] Path key hash: 02a1ab9eadb58996cfcb9b108e200f801a8cf8dc8d6b10b24d19506079ebde77
+2025-05-16 01:52:23.341 [info] Handshake start
+2025-05-16 01:52:23.837 [info] Handshake timing: 499.3481009999996, response: {"status":"STATUS_SUCCESS","codebases":[{"codebaseId":"4f4fa747-b2e5-4658-94b0-c7fb1982a2f2","status":"STATUS_UP_TO_DATE"}]}
+2025-05-16 01:52:23.837 [info] Handshake result: {"status":"STATUS_SUCCESS","codebases":[{"codebaseId":"4f4fa747-b2e5-4658-94b0-c7fb1982a2f2","status":"STATUS_UP_TO_DATE"}]}
+2025-05-16 01:52:23.837 [info] Starting fast remote sync.
+2025-05-16 01:52:23.838 [info] Total num embeddable files: 50
+2025-05-16 01:52:23.838 [info] Root hash: 07755c8a754f219a656eb28bc7408970c798a94d8b872eb94fddbee441c94806
+2025-05-16 01:52:23.840 [info] Finishing sync (hasUpdates: false, isErr: false)
+2025-05-16 01:52:24.013 [info] Finished indexing repository.
+2025-05-16 01:52:24.013 [info] Indexing job successfully done or aborted.
+2025-05-16 01:55:26.968 [error] Git command failed: git cat-file -e origin/main:.devcontainer/devcontainer.json Command failed: git cat-file -e origin/main:.devcontainer/devcontainer.json
+fatal: path '.devcontainer/devcontainer.json' does not exist in 'origin/main'
+
+2025-05-16 01:57:13.679 [error] Git command failed: git cat-file -e origin/main:.devcontainer/devcontainer.json Command failed: git cat-file -e origin/main:.devcontainer/devcontainer.json
+fatal: path '.devcontainer/devcontainer.json' does not exist in 'origin/main'
+
+2025-05-16 01:57:23.315 [info] multiCodebaseIndexingJob dispose
+2025-05-16 01:57:23.315 [info] Aborting indexing job.
+2025-05-16 01:57:23.315 [info] Setting global status from status tracker: synced
+2025-05-16 01:57:23.315 [info] Doing a startup handshake.
+2025-05-16 01:57:23.369 [info] Finished computing merkle tree in 45.89738400001079 ms.
+2025-05-16 01:57:23.373 [info] Doing the initial handshake with hash: 43709b67db24fd7cc0f03751de25d66b257df096c6e06cceed2412d382c25d83
+2025-05-16 01:57:23.382 [info] Computed simhash vector of length: 256
+2025-05-16 01:57:23.382 [info] Path key hash: 02a1ab9eadb58996cfcb9b108e200f801a8cf8dc8d6b10b24d19506079ebde77
+2025-05-16 01:57:23.382 [info] Handshake start
+2025-05-16 01:57:23.608 [info] Handshake timing: 226.6936160000041, response: {"status":"STATUS_SUCCESS","codebases":[{"codebaseId":"4f4fa747-b2e5-4658-94b0-c7fb1982a2f2","status":"STATUS_OUT_OF_SYNC"}]}
+2025-05-16 01:57:23.608 [info] Handshake result: {"status":"STATUS_SUCCESS","codebases":[{"codebaseId":"4f4fa747-b2e5-4658-94b0-c7fb1982a2f2","status":"STATUS_OUT_OF_SYNC"}]}
+2025-05-16 01:57:23.608 [info] Starting fast remote sync.
+2025-05-16 01:57:23.608 [info] Total num embeddable files: 51
+2025-05-16 01:57:23.609 [info] Root hash: 43709b67db24fd7cc0f03751de25d66b257df096c6e06cceed2412d382c25d83
+2025-05-16 01:57:23.609 [info] In the out of sync case.
+2025-05-16 01:57:23.611 [info] Waiting on semaphore to be released 1
+2025-05-16 01:57:23.811 [info] Waiting on semaphore to be released 1
+2025-05-16 01:57:24.013 [info] Waiting on semaphore to be released 1
+2025-05-16 01:57:24.212 [info] Waiting on semaphore to be released 1
+2025-05-16 01:57:24.414 [info] Waiting on semaphore to be released 1
+2025-05-16 01:57:24.614 [info] Waiting on semaphore to be released 1
+2025-05-16 01:57:24.816 [info] Waiting on semaphore to be released 1
+2025-05-16 01:57:25.017 [info] Waiting on semaphore to be released 1
+2025-05-16 01:57:25.216 [info] Waiting on semaphore to be released 1
+2025-05-16 01:57:25.417 [info] Waiting on semaphore to be released 1
+2025-05-16 01:57:25.616 [info] Waiting on semaphore to be released 1
+2025-05-16 01:57:25.817 [info] setting numJobsToGo to 1
+2025-05-16 01:57:25.817 [info] [startSync]: numJobs: 1
+2025-05-16 01:57:25.817 [info] Uploading 1 files.
+2025-05-16 01:57:25.819 [info] Total number of files to embed: 51
+2025-05-16 01:57:25.820 [info] Not aborted
+2025-05-16 01:57:25.820 [info] Starting while loop.
+2025-05-16 01:57:25.820 [info] fileQueue.length: 1
+2025-05-16 01:57:25.820 [info] fileQueue.length: 0
+2025-05-16 01:57:25.820 [info] Waiting for jobs to finish. currentIndexingJobs.length: 1 concurrentUploads.current: 2 fileQueue.length: 0
+2025-05-16 01:57:26.579 [info] Completed job successfully: 4f4fa747-b2e5-4658-94b0-c7fb1982a2f2 ./src/app/api/auth/[...nextauth]/route.js
+2025-05-16 01:57:26.579 [info] Waiting for jobs to finish. currentIndexingJobs.length: 0 concurrentUploads.current: 3 fileQueue.length: 0
+2025-05-16 01:57:26.785 [info] Finishing sync (hasUpdates: true, isErr: false)
+2025-05-16 01:57:27.301 [info] Finished indexing repository.
+2025-05-16 01:57:27.301 [info] Indexing job successfully done or aborted.
+2025-05-16 02:02:11.528 [info] Get user commits took 176.15025100007188ms for 10 commits
+2025-05-16 02:02:13.684 [error] Git command failed: git cat-file -e origin/main:.devcontainer/devcontainer.json Command failed: git cat-file -e origin/main:.devcontainer/devcontainer.json
+fatal: path '.devcontainer/devcontainer.json' does not exist in 'origin/main'
+
+2025-05-16 02:02:23.320 [info] multiCodebaseIndexingJob dispose
+2025-05-16 02:02:23.320 [info] Aborting indexing job.
+2025-05-16 02:02:23.320 [info] Setting global status from status tracker: synced
+2025-05-16 02:02:23.320 [info] Doing a startup handshake.
+2025-05-16 02:02:23.329 [info] Finished computing merkle tree in 1.7926160000497475 ms.
+2025-05-16 02:02:23.329 [info] Doing the initial handshake with hash: 79ccd5cfacd70133b5ca2d59247d33ef99eb4a73ef7e1590bace022ec429568b
+2025-05-16 02:02:23.344 [info] Computed simhash vector of length: 256
+2025-05-16 02:02:23.344 [info] Path key hash: 02a1ab9eadb58996cfcb9b108e200f801a8cf8dc8d6b10b24d19506079ebde77
+2025-05-16 02:02:23.344 [info] Handshake start
+2025-05-16 02:02:23.539 [info] Handshake timing: 197.95986699999776, response: {"status":"STATUS_SUCCESS","codebases":[{"codebaseId":"4f4fa747-b2e5-4658-94b0-c7fb1982a2f2","status":"STATUS_OUT_OF_SYNC"}]}
+2025-05-16 02:02:23.539 [info] Handshake result: {"status":"STATUS_SUCCESS","codebases":[{"codebaseId":"4f4fa747-b2e5-4658-94b0-c7fb1982a2f2","status":"STATUS_OUT_OF_SYNC"}]}
+2025-05-16 02:02:23.539 [info] Starting fast remote sync.
+2025-05-16 02:02:23.540 [info] Total num embeddable files: 48
+2025-05-16 02:02:23.540 [info] Root hash: 79ccd5cfacd70133b5ca2d59247d33ef99eb4a73ef7e1590bace022ec429568b
+2025-05-16 02:02:23.541 [info] In the out of sync case.
+2025-05-16 02:02:23.542 [info] Waiting on semaphore to be released 1
+2025-05-16 02:02:23.741 [info] Waiting on semaphore to be released 1
+2025-05-16 02:02:23.942 [info] Waiting on semaphore to be released 1
+2025-05-16 02:02:24.142 [info] Waiting on semaphore to be released 1
+2025-05-16 02:02:24.342 [info] Waiting on semaphore to be released 1
+2025-05-16 02:02:24.545 [info] Waiting on semaphore to be released 2
+2025-05-16 02:02:24.743 [info] Waiting on semaphore to be released 2
+2025-05-16 02:02:24.945 [info] Waiting on semaphore to be released 2
+2025-05-16 02:02:25.144 [info] Waiting on semaphore to be released 1
+2025-05-16 02:02:25.344 [info] Waiting on semaphore to be released 1
+2025-05-16 02:02:25.545 [info] Waiting on semaphore to be released 1
+2025-05-16 02:02:25.745 [info] Waiting on semaphore to be released 1
+2025-05-16 02:02:25.945 [info] setting numJobsToGo to 0
+2025-05-16 02:02:25.958 [info] [startSync]: numJobs: 0
+2025-05-16 02:02:26.816 [info] Uploading 0 files.
+2025-05-16 02:02:26.816 [info] Total number of files to embed: 48
+2025-05-16 02:02:26.816 [info] Not aborted
+2025-05-16 02:02:26.816 [info] Starting while loop.
+2025-05-16 02:02:27.022 [info] Finishing sync (hasUpdates: true, isErr: false)
+2025-05-16 02:02:28.658 [info] Finished indexing repository.
+2025-05-16 02:02:28.658 [info] Indexing job successfully done or aborted.
+2025-05-16 02:07:13.693 [error] Git command failed: git cat-file -e origin/main:.devcontainer/devcontainer.json Command failed: git cat-file -e origin/main:.devcontainer/devcontainer.json
+fatal: path '.devcontainer/devcontainer.json' does not exist in 'origin/main'
+
+2025-05-16 02:07:23.317 [info] multiCodebaseIndexingJob dispose
+2025-05-16 02:07:23.317 [info] Aborting indexing job.
+2025-05-16 02:07:23.317 [info] Setting global status from status tracker: synced
+2025-05-16 02:07:23.317 [info] Doing a startup handshake.
+2025-05-16 02:07:23.324 [info] Finished computing merkle tree in 1.8630859999684617 ms.
+2025-05-16 02:07:23.326 [info] Doing the initial handshake with hash: 4b75bd0934fb80e0eb7b093887932ac60b46c5c0145ecbdab96ba25f0eb3b357
+2025-05-16 02:07:23.342 [info] Computed simhash vector of length: 256
+2025-05-16 02:07:23.343 [info] Path key hash: 02a1ab9eadb58996cfcb9b108e200f801a8cf8dc8d6b10b24d19506079ebde77
+2025-05-16 02:07:23.343 [info] Handshake start
+2025-05-16 02:07:23.603 [info] Handshake timing: 262.2625919999555, response: {"status":"STATUS_SUCCESS","codebases":[{"codebaseId":"4f4fa747-b2e5-4658-94b0-c7fb1982a2f2","status":"STATUS_OUT_OF_SYNC"}]}
+2025-05-16 02:07:23.603 [info] Handshake result: {"status":"STATUS_SUCCESS","codebases":[{"codebaseId":"4f4fa747-b2e5-4658-94b0-c7fb1982a2f2","status":"STATUS_OUT_OF_SYNC"}]}
+2025-05-16 02:07:23.603 [info] Starting fast remote sync.
+2025-05-16 02:07:23.603 [info] Total num embeddable files: 44
+2025-05-16 02:07:23.604 [info] Root hash: 4b75bd0934fb80e0eb7b093887932ac60b46c5c0145ecbdab96ba25f0eb3b357
+2025-05-16 02:07:23.604 [info] In the out of sync case.
+2025-05-16 02:07:23.606 [info] Waiting on semaphore to be released 1
+2025-05-16 02:07:23.805 [info] Waiting on semaphore to be released 1
+2025-05-16 02:07:24.006 [info] Waiting on semaphore to be released 1
+2025-05-16 02:07:24.207 [info] Waiting on semaphore to be released 1
+2025-05-16 02:07:24.408 [info] Waiting on semaphore to be released 2
+2025-05-16 02:07:24.609 [info] Waiting on semaphore to be released 3
+2025-05-16 02:07:24.808 [info] Waiting on semaphore to be released 2
+2025-05-16 02:07:25.006 [info] Waiting on semaphore to be released 2
+2025-05-16 02:07:25.208 [info] Waiting on semaphore to be released 2
+2025-05-16 02:07:25.407 [info] Waiting on semaphore to be released 2
+2025-05-16 02:07:25.608 [info] setting numJobsToGo to 0
+2025-05-16 02:07:25.616 [info] [startSync]: numJobs: 0
+2025-05-16 02:07:26.337 [info] Uploading 0 files.
+2025-05-16 02:07:26.338 [info] Total number of files to embed: 44
+2025-05-16 02:07:26.338 [info] Not aborted
+2025-05-16 02:07:26.338 [info] Starting while loop.
+2025-05-16 02:07:26.543 [info] Finishing sync (hasUpdates: true, isErr: false)
+2025-05-16 02:07:27.053 [info] Finished indexing repository.
+2025-05-16 02:07:27.053 [info] Indexing job successfully done or aborted.
+2025-05-16 02:07:53.532 [error] Git command failed: git cat-file -e origin/main:.devcontainer/devcontainer.json Command failed: git cat-file -e origin/main:.devcontainer/devcontainer.json
+fatal: path '.devcontainer/devcontainer.json' does not exist in 'origin/main'
+
+2025-05-16 02:10:56.620 [error] Git command failed: git cat-file -e origin/main:.devcontainer/devcontainer.json Command failed: git cat-file -e origin/main:.devcontainer/devcontainer.json
+fatal: path '.devcontainer/devcontainer.json' does not exist in 'origin/main'
+
+2025-05-16 02:12:11.366 [info] Get user commits took 25.691673000110313ms for 10 commits
+2025-05-16 02:12:13.675 [error] Git command failed: git cat-file -e origin/main:.devcontainer/devcontainer.json Command failed: git cat-file -e origin/main:.devcontainer/devcontainer.json
+fatal: path '.devcontainer/devcontainer.json' does not exist in 'origin/main'
+
+2025-05-16 02:12:23.313 [info] multiCodebaseIndexingJob dispose
+2025-05-16 02:12:23.313 [info] Aborting indexing job.
+2025-05-16 02:12:23.313 [info] Setting global status from status tracker: synced
+2025-05-16 02:12:23.313 [info] Doing a startup handshake.
+2025-05-16 02:12:23.326 [info] Finished computing merkle tree in 6.079124000156298 ms.
+2025-05-16 02:12:23.327 [info] Doing the initial handshake with hash: 767d9f0fae8390a5f3ce51682d3d90e1b70c6873466cd8f08b1c10b561d3f211
+2025-05-16 02:12:23.342 [info] Computed simhash vector of length: 256
+2025-05-16 02:12:23.342 [info] Path key hash: 02a1ab9eadb58996cfcb9b108e200f801a8cf8dc8d6b10b24d19506079ebde77
+2025-05-16 02:12:23.342 [info] Handshake start
+2025-05-16 02:12:23.604 [info] Handshake timing: 262.98077000002377, response: {"status":"STATUS_SUCCESS","codebases":[{"codebaseId":"4f4fa747-b2e5-4658-94b0-c7fb1982a2f2","status":"STATUS_OUT_OF_SYNC"}]}
+2025-05-16 02:12:23.604 [info] Handshake result: {"status":"STATUS_SUCCESS","codebases":[{"codebaseId":"4f4fa747-b2e5-4658-94b0-c7fb1982a2f2","status":"STATUS_OUT_OF_SYNC"}]}
+2025-05-16 02:12:23.604 [info] Starting fast remote sync.
+2025-05-16 02:12:23.604 [info] Total num embeddable files: 44
+2025-05-16 02:12:23.605 [info] Root hash: 767d9f0fae8390a5f3ce51682d3d90e1b70c6873466cd8f08b1c10b561d3f211
+2025-05-16 02:12:23.605 [info] In the out of sync case.
+2025-05-16 02:12:23.606 [info] Waiting on semaphore to be released 1
+2025-05-16 02:12:23.805 [info] Waiting on semaphore to be released 1
+2025-05-16 02:12:24.006 [info] setting numJobsToGo to 1
+2025-05-16 02:12:24.006 [info] [startSync]: numJobs: 1
+2025-05-16 02:12:24.006 [info] Uploading 1 files.
+2025-05-16 02:12:24.007 [info] Total number of files to embed: 44
+2025-05-16 02:12:24.007 [info] Not aborted
+2025-05-16 02:12:24.007 [info] Starting while loop.
+2025-05-16 02:12:24.007 [info] fileQueue.length: 1
+2025-05-16 02:12:24.007 [info] fileQueue.length: 0
+2025-05-16 02:12:24.007 [info] Waiting for jobs to finish. currentIndexingJobs.length: 1 concurrentUploads.current: 2 fileQueue.length: 0
+2025-05-16 02:12:25.653 [info] Completed job successfully: 4f4fa747-b2e5-4658-94b0-c7fb1982a2f2 ./next.config.js
+2025-05-16 02:12:25.653 [info] Waiting for jobs to finish. currentIndexingJobs.length: 0 concurrentUploads.current: 3 fileQueue.length: 0
+2025-05-16 02:12:25.961 [info] Finishing sync (hasUpdates: true, isErr: false)
+2025-05-16 02:12:26.574 [info] Finished indexing repository.
+2025-05-16 02:12:26.574 [info] Indexing job successfully done or aborted.
+2025-05-16 02:17:13.119 [error] Git command failed: git cat-file -e origin/main:.devcontainer/devcontainer.json Command failed: git cat-file -e origin/main:.devcontainer/devcontainer.json
+fatal: path '.devcontainer/devcontainer.json' does not exist in 'origin/main'
+
+2025-05-16 02:17:23.314 [info] multiCodebaseIndexingJob dispose
+2025-05-16 02:17:23.314 [info] Aborting indexing job.
+2025-05-16 02:17:23.314 [info] Setting global status from status tracker: synced
+2025-05-16 02:17:23.314 [info] Doing a startup handshake.
+2025-05-16 02:17:23.343 [info] Finished computing merkle tree in 23.93495500017889 ms.
+2025-05-16 02:17:23.347 [info] Doing the initial handshake with hash: cfca3614cb7f1085f0fc42a47a378e64316667d482d1137d9b3278d7a6047405
+2025-05-16 02:17:23.351 [info] Computed simhash vector of length: 256
+2025-05-16 02:17:23.351 [info] Path key hash: 02a1ab9eadb58996cfcb9b108e200f801a8cf8dc8d6b10b24d19506079ebde77
+2025-05-16 02:17:23.351 [info] Handshake start
+2025-05-16 02:17:27.369 [warning] Retrying handshake with timeout 4000. Error:  [deadline_exceeded] the operation timed out
+2025-05-16 02:17:27.369 [info] Handshake start
+2025-05-16 02:17:27.597 [info] Handshake timing: 236.15850599994883, response: {"status":"STATUS_SUCCESS","codebases":[{"codebaseId":"4f4fa747-b2e5-4658-94b0-c7fb1982a2f2","status":"STATUS_OUT_OF_SYNC"}]}
+2025-05-16 02:17:27.597 [info] Handshake result: {"status":"STATUS_SUCCESS","codebases":[{"codebaseId":"4f4fa747-b2e5-4658-94b0-c7fb1982a2f2","status":"STATUS_OUT_OF_SYNC"}]}
+2025-05-16 02:17:27.597 [info] Starting fast remote sync.
+2025-05-16 02:17:27.597 [info] Total num embeddable files: 45
+2025-05-16 02:17:27.598 [info] Root hash: cfca3614cb7f1085f0fc42a47a378e64316667d482d1137d9b3278d7a6047405
+2025-05-16 02:17:27.598 [info] In the out of sync case.
+2025-05-16 02:17:27.599 [info] Waiting on semaphore to be released 1
+2025-05-16 02:17:27.798 [info] Waiting on semaphore to be released 1
+2025-05-16 02:17:27.999 [info] Waiting on semaphore to be released 1
+2025-05-16 02:17:28.199 [info] Waiting on semaphore to be released 1
+2025-05-16 02:17:28.400 [info] Waiting on semaphore to be released 1
+2025-05-16 02:17:28.601 [info] Waiting on semaphore to be released 1
+2025-05-16 02:17:28.801 [info] Waiting on semaphore to be released 1
+2025-05-16 02:17:29.003 [info] Waiting on semaphore to be released 1
+2025-05-16 02:17:29.201 [info] Waiting on semaphore to be released 1
+2025-05-16 02:17:29.402 [info] setting numJobsToGo to 2
+2025-05-16 02:17:29.402 [info] [startSync]: numJobs: 2
+2025-05-16 02:17:29.402 [info] Uploading 2 files.
+2025-05-16 02:17:29.405 [info] Total number of files to embed: 45
+2025-05-16 02:17:29.405 [info] Not aborted
+2025-05-16 02:17:29.405 [info] Starting while loop.
+2025-05-16 02:17:29.405 [info] fileQueue.length: 2
+2025-05-16 02:17:29.405 [info] fileQueue.length: 1
+2025-05-16 02:17:29.405 [info] fileQueue.length: 0
+2025-05-16 02:17:29.405 [info] Waiting for jobs to finish. currentIndexingJobs.length: 2 concurrentUploads.current: 2 fileQueue.length: 0
+2025-05-16 02:17:30.907 [info] Completed job successfully: 4f4fa747-b2e5-4658-94b0-c7fb1982a2f2 ./src/app/scan/page.tsx
+2025-05-16 02:17:30.908 [info] Waiting for jobs to finish. currentIndexingJobs.length: 1 concurrentUploads.current: 3 fileQueue.length: 0
+2025-05-16 02:17:30.908 [info] Completed job successfully: 4f4fa747-b2e5-4658-94b0-c7fb1982a2f2 ./src/app/scan/scanpageconte.tsx
+2025-05-16 02:17:30.908 [info] Waiting for jobs to finish. currentIndexingJobs.length: 0 concurrentUploads.current: 4 fileQueue.length: 0
+2025-05-16 02:17:31.219 [info] Finishing sync (hasUpdates: true, isErr: false)
+2025-05-16 02:17:31.829 [info] Finished indexing repository.
+2025-05-16 02:17:31.829 [info] Indexing job successfully done or aborted.
+2025-05-16 02:22:11.392 [info] Get user commits took 41.4577130000107ms for 10 commits
+2025-05-16 02:22:13.687 [error] Git command failed: git cat-file -e origin/main:.devcontainer/devcontainer.json Command failed: git cat-file -e origin/main:.devcontainer/devcontainer.json
+fatal: path '.devcontainer/devcontainer.json' does not exist in 'origin/main'
+
+2025-05-16 02:22:23.320 [info] multiCodebaseIndexingJob dispose
+2025-05-16 02:22:23.320 [info] Aborting indexing job.
+2025-05-16 02:22:23.320 [info] Setting global status from status tracker: synced
+2025-05-16 02:22:23.320 [info] Doing a startup handshake.
+2025-05-16 02:22:23.353 [info] Finished computing merkle tree in 26.459646999835968 ms.
+2025-05-16 02:22:23.359 [info] Doing the initial handshake with hash: 3df425050521d82bb9c1f104f2ba20491180fe6ed361d54b4c6df49835193373
+2025-05-16 02:22:23.369 [info] Computed simhash vector of length: 256
+2025-05-16 02:22:23.369 [info] Path key hash: 02a1ab9eadb58996cfcb9b108e200f801a8cf8dc8d6b10b24d19506079ebde77
+2025-05-16 02:22:23.369 [info] Handshake start
+2025-05-16 02:22:23.543 [info] Handshake timing: 176.97291200002655, response: {"status":"STATUS_SUCCESS","codebases":[{"codebaseId":"4f4fa747-b2e5-4658-94b0-c7fb1982a2f2","status":"STATUS_OUT_OF_SYNC"}]}
+2025-05-16 02:22:23.543 [info] Handshake result: {"status":"STATUS_SUCCESS","codebases":[{"codebaseId":"4f4fa747-b2e5-4658-94b0-c7fb1982a2f2","status":"STATUS_OUT_OF_SYNC"}]}
+2025-05-16 02:22:23.543 [info] Starting fast remote sync.
+2025-05-16 02:22:23.543 [info] Total num embeddable files: 45
+2025-05-16 02:22:23.544 [info] Root hash: 3df425050521d82bb9c1f104f2ba20491180fe6ed361d54b4c6df49835193373
+2025-05-16 02:22:23.544 [info] In the out of sync case.
+2025-05-16 02:22:23.546 [info] Waiting on semaphore to be released 1
+2025-05-16 02:22:23.746 [info] Waiting on semaphore to be released 1
+2025-05-16 02:22:23.946 [info] Waiting on semaphore to be released 1
+2025-05-16 02:22:24.146 [info] Waiting on semaphore to be released 1
+2025-05-16 02:22:24.346 [info] Waiting on semaphore to be released 1
+2025-05-16 02:22:24.546 [info] Waiting on semaphore to be released 1
+2025-05-16 02:22:24.747 [info] Waiting on semaphore to be released 1
+2025-05-16 02:22:24.947 [info] Waiting on semaphore to be released 1
+2025-05-16 02:22:25.148 [info] setting numJobsToGo to 1
+2025-05-16 02:22:25.148 [info] [startSync]: numJobs: 1
+2025-05-16 02:22:25.148 [info] Uploading 1 files.
+2025-05-16 02:22:25.151 [info] Total number of files to embed: 45
+2025-05-16 02:22:25.151 [info] Not aborted
+2025-05-16 02:22:25.151 [info] Starting while loop.
+2025-05-16 02:22:25.151 [info] fileQueue.length: 1
+2025-05-16 02:22:25.151 [info] fileQueue.length: 0
+2025-05-16 02:22:25.151 [info] Waiting for jobs to finish. currentIndexingJobs.length: 1 concurrentUploads.current: 2 fileQueue.length: 0
+2025-05-16 02:22:26.747 [info] Completed job successfully: 4f4fa747-b2e5-4658-94b0-c7fb1982a2f2 ./src/app/(game)/[gameId]/play/page.tsx
+2025-05-16 02:22:26.748 [info] Waiting for jobs to finish. currentIndexingJobs.length: 0 concurrentUploads.current: 3 fileQueue.length: 0
+2025-05-16 02:22:26.937 [info] Finishing sync (hasUpdates: true, isErr: false)
+2025-05-16 02:22:27.458 [info] Finished indexing repository.
+2025-05-16 02:22:27.458 [info] Indexing job successfully done or aborted.
+2025-05-16 02:25:58.787 [error] Git command failed: git cat-file -e origin/main:.devcontainer/devcontainer.json Command failed: git cat-file -e origin/main:.devcontainer/devcontainer.json
+fatal: path '.devcontainer/devcontainer.json' does not exist in 'origin/main'
+
+2025-05-16 02:27:13.681 [error] Git command failed: git cat-file -e origin/main:.devcontainer/devcontainer.json Command failed: git cat-file -e origin/main:.devcontainer/devcontainer.json
+fatal: path '.devcontainer/devcontainer.json' does not exist in 'origin/main'
+
+2025-05-16 02:27:23.315 [info] multiCodebaseIndexingJob dispose
+2025-05-16 02:27:23.315 [info] Aborting indexing job.
+2025-05-16 02:27:23.315 [info] Setting global status from status tracker: synced
+2025-05-16 02:27:23.315 [info] Doing a startup handshake.
+2025-05-16 02:27:23.356 [info] Finished computing merkle tree in 38.60246200021356 ms.
+2025-05-16 02:27:23.358 [info] Doing the initial handshake with hash: 5a039592d780a02ad009175dd7848d7abfffbe6a12dd100d2bee1a7fbfde714d
+2025-05-16 02:27:23.368 [info] Computed simhash vector of length: 256
+2025-05-16 02:27:23.368 [info] Path key hash: 02a1ab9eadb58996cfcb9b108e200f801a8cf8dc8d6b10b24d19506079ebde77
+2025-05-16 02:27:23.368 [info] Handshake start
+2025-05-16 02:27:23.540 [info] Handshake timing: 173.28515199990943, response: {"status":"STATUS_SUCCESS","codebases":[{"codebaseId":"4f4fa747-b2e5-4658-94b0-c7fb1982a2f2","status":"STATUS_OUT_OF_SYNC"}]}
+2025-05-16 02:27:23.540 [info] Handshake result: {"status":"STATUS_SUCCESS","codebases":[{"codebaseId":"4f4fa747-b2e5-4658-94b0-c7fb1982a2f2","status":"STATUS_OUT_OF_SYNC"}]}
+2025-05-16 02:27:23.540 [info] Starting fast remote sync.
+2025-05-16 02:27:23.540 [info] Total num embeddable files: 45
+2025-05-16 02:27:23.541 [info] Root hash: 5a039592d780a02ad009175dd7848d7abfffbe6a12dd100d2bee1a7fbfde714d
+2025-05-16 02:27:23.541 [info] In the out of sync case.
+2025-05-16 02:27:23.542 [info] Waiting on semaphore to be released 1
+2025-05-16 02:27:23.742 [info] Waiting on semaphore to be released 1
+2025-05-16 02:27:23.943 [info] Waiting on semaphore to be released 1
+2025-05-16 02:27:24.143 [info] Waiting on semaphore to be released 1
+2025-05-16 02:27:24.343 [info] Waiting on semaphore to be released 1
+2025-05-16 02:27:24.544 [info] Waiting on semaphore to be released 1
+2025-05-16 02:27:24.744 [info] setting numJobsToGo to 1
+2025-05-16 02:27:24.744 [info] [startSync]: numJobs: 1
+2025-05-16 02:27:24.744 [info] Uploading 1 files.
+2025-05-16 02:27:24.746 [info] Total number of files to embed: 45
+2025-05-16 02:27:24.746 [info] Not aborted
+2025-05-16 02:27:24.746 [info] Starting while loop.
+2025-05-16 02:27:24.746 [info] fileQueue.length: 1
+2025-05-16 02:27:24.746 [info] fileQueue.length: 0
+2025-05-16 02:27:24.746 [info] Waiting for jobs to finish. currentIndexingJobs.length: 1 concurrentUploads.current: 2 fileQueue.length: 0
+2025-05-16 02:27:26.242 [info] Completed job successfully: 4f4fa747-b2e5-4658-94b0-c7fb1982a2f2 ./src/app/(game)/[gameId]/play/page.tsx
+2025-05-16 02:27:26.242 [info] Waiting for jobs to finish. currentIndexingJobs.length: 0 concurrentUploads.current: 3 fileQueue.length: 0
+2025-05-16 02:27:26.468 [info] Finishing sync (hasUpdates: true, isErr: false)
+2025-05-16 02:27:26.904 [info] Finished indexing repository.
+2025-05-16 02:27:26.904 [info] Indexing job successfully done or aborted.
+2025-05-16 02:30:45.959 [info] multiCodebaseIndexingJob dispose
+2025-05-16 02:30:45.959 [info] Aborting indexing job.

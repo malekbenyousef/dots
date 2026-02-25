@@ -1,0 +1,24 @@
+2026/02/20-11:56:40.086 3a3557 Reusing MANIFEST /home/malk/.config/google-chrome/Default/IndexedDB/chrome-extension_hnmpcagpplmpfojmgmnngilcnanddlhb_0.indexeddb.leveldb/MANIFEST-000001
+2026/02/20-11:56:40.087 3a3557 Recovering log #397
+2026/02/20-11:56:40.088 3a3557 Reusing old log /home/malk/.config/google-chrome/Default/IndexedDB/chrome-extension_hnmpcagpplmpfojmgmnngilcnanddlhb_0.indexeddb.leveldb/000397.log 
+2026/02/20-11:56:40.101 3a35c6 Level-0 table #403: started
+2026/02/20-11:56:40.104 3a35c6 Level-0 table #403: 18306 bytes OK
+2026/02/20-11:56:40.107 3a35c6 Delete type=0 #397
+2026/02/20-11:56:40.108 3a35c5 Manual compaction at level-0 from '\x00x\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00y\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/02/20-11:56:40.110 3a3555 Level-0 table #405: started
+2026/02/20-11:56:40.112 3a3555 Level-0 table #405: 550 bytes OK
+2026/02/20-11:56:40.114 3a3555 Delete type=0 #402
+2026/02/20-11:56:40.115 3a3555 Manual compaction at level-0 from '\x00y\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00z\x00\x00\x00' @ 0 : 0; will stop at '\x00y\x00\x00\x05' @ 49442 : 1
+2026/02/20-11:56:40.115 3a3555 Compacting 1@0 + 1@1 files
+2026/02/20-11:56:40.119 3a3555 Generated table #406@0: 535 keys, 10373 bytes
+2026/02/20-11:56:40.119 3a3555 Compacted 1@0 + 1@1 files => 10373 bytes
+2026/02/20-11:56:40.123 3a3555 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/02/20-11:56:40.124 3a3555 Delete type=2 #405
+2026/02/20-11:56:40.124 3a3555 Manual compaction at level-0 from '\x00y\x00\x00\x05' @ 49442 : 1 .. '\x00z\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/02/20-11:56:40.131 3a3555 Compacting 1@1 + 1@2 files
+2026/02/20-11:56:40.143 3a3555 Generated table #407@1: 5344 keys, 110035 bytes
+2026/02/20-11:56:40.143 3a3555 Compacted 1@1 + 1@2 files => 110035 bytes
+2026/02/20-11:56:40.150 3a3555 compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/02/20-11:56:40.151 3a3555 Delete type=2 #403
+2026/02/20-11:56:40.151 3a3555 Delete type=2 #406
+2026/02/20-11:56:40.151 3a3555 Delete type=2 #400

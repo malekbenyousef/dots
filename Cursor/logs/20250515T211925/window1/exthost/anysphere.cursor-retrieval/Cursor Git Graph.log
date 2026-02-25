@@ -1,0 +1,5 @@
+2025-05-15 21:19:30.536 [info] Using repo backend url https://repo42.cursor.sh
+2025-05-15 21:19:32.380 [error] Failed to get git graph client
+2025-05-15 21:24:34.383 [error] Failed to get git graph client
+2025-05-15 21:29:34.383 [error] Failed to get git graph client
+2025-05-15 21:34:33.223 [info] Git graph is disabled. shouldIndex: true isEnabled: false

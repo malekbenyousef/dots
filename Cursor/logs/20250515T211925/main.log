@@ -1,0 +1,6 @@
+2025-05-15 21:19:26.112 [info] updateURL https://api2.cursor.sh/updates/api/update/linux-x64/cursor/0.49.6/a4218a1feb1704fe0cd768f84c9099f79b1f736a33cdda7469731dda1d47b958/stable
+2025-05-15 21:19:26.112 [info] update#setState idle
+2025-05-15 21:19:28.017 [error] vscode-file: Refused to load resource /tmp/.mount_CursorHxz9rW/usr/share/cursor/resources/app/extensions/theme-seti/icons/seti.woff from vscode-file: protocol (original URL: vscode-file://vscode-app/tmp/.mount_CursorHxz9rW/usr/share/cursor/resources/app/extensions/theme-seti/icons/seti.woff)
+2025-05-15 21:19:56.004 [info] update#setState checking for updates
+2025-05-15 21:19:56.259 [info] update#setState ready
+2025-05-15 23:16:12.574 [info] Extension host with pid 704564 exited with code: 0, signal: unknown.

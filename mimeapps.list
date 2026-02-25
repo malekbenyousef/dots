@@ -1,0 +1,35 @@
+[Added Associations]
+application/x-extension-htm=firefox.desktop;zen.desktop;
+application/x-extension-html=firefox.desktop;zen.desktop;
+application/x-extension-shtml=firefox.desktop;zen.desktop;
+application/x-extension-xht=firefox.desktop;zen.desktop;
+application/x-extension-xhtml=firefox.desktop;zen.desktop;
+application/xhtml+xml=firefox.desktop;zen.desktop;
+image/jpeg=nsxiv-3.desktop;nsxiv-2.desktop;firefox-3.desktop;
+image/png=firefox-2.desktop;
+text/html=zen-browser-4.desktop;zen-browser-3.desktop;zen-browser-2.desktop;zen-browser.desktop;firefox.desktop;zen.desktop;
+video/mp4=mplayer-2.desktop;vlc-2.desktop;
+x-scheme-handler/chrome=zen.desktop;firefox.desktop;
+x-scheme-handler/http=zen.desktop;firefox.desktop;
+x-scheme-handler/https=zen.desktop;firefox.desktop;
+
+[Default Applications]
+application/x-extension-htm=zen.desktop
+application/x-extension-html=zen.desktop
+application/x-extension-shtml=zen.desktop
+application/x-extension-xht=zen.desktop
+application/x-extension-xhtml=zen.desktop
+application/xhtml+xml=zen.desktop
+image/bmp=imv.desktop
+image/gif=imv.desktop
+image/jpeg=imv.desktop
+image/png=imv.desktop
+image/tiff=imv.desktop
+image/webp=imv.desktop
+text/html=zen-browser-4.desktop;
+video/mp4=mplayer-2.desktop;
+x-scheme-handler/about=google-chrome.desktop
+x-scheme-handler/chrome=zen.desktop
+x-scheme-handler/http=zen.desktop
+x-scheme-handler/https=zen.desktop
+x-scheme-handler/unknown=google-chrome.desktop

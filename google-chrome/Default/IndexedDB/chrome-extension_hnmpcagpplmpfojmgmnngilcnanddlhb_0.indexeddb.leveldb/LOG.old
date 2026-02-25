@@ -1,0 +1,24 @@
+2026/02/13-14:41:40.889 316c4a Reusing MANIFEST /home/malk/.config/google-chrome/Default/IndexedDB/chrome-extension_hnmpcagpplmpfojmgmnngilcnanddlhb_0.indexeddb.leveldb/MANIFEST-000001
+2026/02/13-14:41:40.889 316c4a Recovering log #390
+2026/02/13-14:41:40.892 316c4a Reusing old log /home/malk/.config/google-chrome/Default/IndexedDB/chrome-extension_hnmpcagpplmpfojmgmnngilcnanddlhb_0.indexeddb.leveldb/000390.log 
+2026/02/13-14:41:40.905 316cbc Level-0 table #396: started
+2026/02/13-14:41:40.911 316cbc Level-0 table #396: 65336 bytes OK
+2026/02/13-14:41:40.915 316cbc Delete type=0 #390
+2026/02/13-14:41:40.916 316c4a Manual compaction at level-0 from '\x00v\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00w\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/02/13-14:41:40.917 316cbb Level-0 table #398: started
+2026/02/13-14:41:40.920 316cbb Level-0 table #398: 552 bytes OK
+2026/02/13-14:41:40.922 316cbb Delete type=0 #395
+2026/02/13-14:41:40.923 316c4d Manual compaction at level-0 from '\x00w\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00x\x00\x00\x00' @ 0 : 0; will stop at '\x00w\x00\x00\x05' @ 48486 : 1
+2026/02/13-14:41:40.923 316c4d Compacting 1@0 + 1@1 files
+2026/02/13-14:41:40.928 316c4d Generated table #399@0: 1953 keys, 24300 bytes
+2026/02/13-14:41:40.928 316c4d Compacted 1@0 + 1@1 files => 24300 bytes
+2026/02/13-14:41:40.929 316c4d compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/02/13-14:41:40.931 316c4d Delete type=2 #398
+2026/02/13-14:41:40.931 316c4d Manual compaction at level-0 from '\x00w\x00\x00\x05' @ 48486 : 1 .. '\x00x\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/02/13-14:41:41.208 316c4d Compacting 1@1 + 1@2 files
+2026/02/13-14:41:41.217 316c4d Generated table #400@1: 5128 keys, 105162 bytes
+2026/02/13-14:41:41.217 316c4d Compacted 1@1 + 1@2 files => 105162 bytes
+2026/02/13-14:41:41.219 316c4d compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/02/13-14:41:41.220 316c4d Delete type=2 #393
+2026/02/13-14:41:41.220 316c4d Delete type=2 #399
+2026/02/13-14:41:41.220 316c4d Delete type=2 #396

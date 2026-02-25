@@ -1,0 +1,61 @@
+2025-05-16 02:30:58.727 [error] Failed to check if file sync is enabled for user {}
+2025-05-16 02:30:58.727 [error] Failed to fetch fsConfig File sync is disabled
+2025-05-16 02:30:58.727 [error] Failed to fetch fsConfig File sync is disabled
+2025-05-16 02:30:58.727 [info] [registerEventListeners] Registering event listeners
+2025-05-16 02:30:59.938 [info] [ENABLED STATUS] Filesync enabled from server.
+2025-05-16 02:31:00.097 [info] Fetched fsConfig in 158.35769600000003ms
+2025-05-16 02:31:00.097 [info] FSConfig response: {"checkFilesyncHashPercent":0.004999999888241291,"rateLimiterBreakerResetTimeMs":300000,"rateLimiterRps":10,"rateLimiterBurstCapacity":50,"maxRecentUpdatesStored":100,"maxModelVersionCacheSize":100,"maxFileSizeToSyncBytes":500000,"syncRetryMaxAttempts":3,"syncRetryInitialDelayMs":20,"syncRetryTimeMultiplier":2,"fileSyncStatusMaxCacheSize":5,"successiveSyncsRequiredForReliance":5,"extraSuccessfulSyncsNeededAfterErrors":0,"bigChangeStrippingThresholdBytes":10000,"lastNUpdatesToSend":15,"fileSyncStatusTtlMs":300000,"syncDebounceMs":250,"syncUpdateThreshold":10}
+2025-05-16 02:31:00.624 [info] [ENABLED STATUS] Filesync enabled from server.
+2025-05-16 02:31:01.188 [info] Fetched fsConfig in 563.5535380000001ms
+2025-05-16 02:31:01.188 [info] FSConfig response: {"checkFilesyncHashPercent":0.004999999888241291,"rateLimiterBreakerResetTimeMs":300000,"rateLimiterRps":10,"rateLimiterBurstCapacity":50,"maxRecentUpdatesStored":100,"maxModelVersionCacheSize":100,"maxFileSizeToSyncBytes":500000,"syncRetryMaxAttempts":3,"syncRetryInitialDelayMs":20,"syncRetryTimeMultiplier":2,"fileSyncStatusMaxCacheSize":5,"successiveSyncsRequiredForReliance":5,"extraSuccessfulSyncsNeededAfterErrors":0,"bigChangeStrippingThresholdBytes":10000,"lastNUpdatesToSend":15,"fileSyncStatusTtlMs":300000,"syncDebounceMs":250,"syncUpdateThreshold":10}
+2025-05-16 02:31:01.189 [info] File sync enabled status: true
+2025-05-16 02:31:01.189 [info] Starting sync of visible tabs
+2025-05-16 02:31:01.349 [info] Uploaded file src/app/join/[gameId]/page.tsx modelVersion=1 in 158.98843300000044ms
+2025-05-16 02:31:01.350 [info] Synced all visible tabs in 161.52974800000084ms
+2025-05-16 02:31:01.471 [info] Starting sync of visible tabs
+2025-05-16 02:31:01.634 [info] Uploaded file src/app/join/[gameId]/page.tsx modelVersion=1 in 162.49097299999994ms
+2025-05-16 02:31:01.634 [info] Synced all visible tabs in 164.0635199999997ms
+2025-05-16 02:31:01.635 [info] [ENABLED STATUS] Filesync enabled from server.
+2025-05-16 02:31:01.797 [info] Fetched fsConfig in 161.96793199999956ms
+2025-05-16 02:31:01.797 [info] FSConfig response: {"checkFilesyncHashPercent":0.004999999888241291,"rateLimiterBreakerResetTimeMs":300000,"rateLimiterRps":10,"rateLimiterBurstCapacity":50,"maxRecentUpdatesStored":100,"maxModelVersionCacheSize":100,"maxFileSizeToSyncBytes":500000,"syncRetryMaxAttempts":3,"syncRetryInitialDelayMs":20,"syncRetryTimeMultiplier":2,"fileSyncStatusMaxCacheSize":5,"successiveSyncsRequiredForReliance":5,"extraSuccessfulSyncsNeededAfterErrors":0,"bigChangeStrippingThresholdBytes":10000,"lastNUpdatesToSend":15,"fileSyncStatusTtlMs":300000,"syncDebounceMs":250,"syncUpdateThreshold":10}
+2025-05-16 02:31:49.279 [info] Uploaded file .next/package.json modelVersion=2 in 375.5185360000032ms
+2025-05-16 02:33:00.371 [info] Uploaded file src/app/(game)/[gameId]/play/page.tsx modelVersion=2 in 851.1671179999976ms
+2025-05-16 02:33:00.372 [info] Uploaded file src/app/(game)/[gameId]/play/page.tsx modelVersion=2 in 849.9543240000057ms
+2025-05-16 02:33:00.599 [info] Uploaded file src/app/(game)/[gameId]/play/page.tsx modelVersion=2 in 235.62952800000494ms
+2025-05-16 02:33:00.600 [info] Uploaded file src/app/(game)/[gameId]/play/page.tsx modelVersion=2 in 235.05822599999374ms
+2025-05-16 02:33:11.863 [info] Uploaded file src/app/(game)/game/[gameId]/page.js modelVersion=2 in 168.72318899998209ms
+2025-05-16 02:33:11.863 [info] Uploaded file src/app/(game)/game/[gameId]/page.js modelVersion=2 in 167.53288400001475ms
+2025-05-16 02:33:28.596 [info] Handled visible editors change in 0.6768319999973755ms
+2025-05-16 02:33:28.622 [info] Handled visible editors change in 0.8212639999983367ms
+2025-05-16 02:34:20.060 [info] Synced file src/app/(game)/[gameId]/play/page.tsx modelVersion=3 in 396.9039359999879ms
+2025-05-16 02:34:20.080 [info] Synced file src/app/(game)/[gameId]/play/page.tsx modelVersion=3 in 153.98227999999654ms
+2025-05-16 02:34:21.093 [info] [ENABLED STATUS] Filesync enabled from server.
+2025-05-16 02:34:21.253 [info] Fetched fsConfig in 159.933526000008ms
+2025-05-16 02:34:21.253 [info] FSConfig response: {"checkFilesyncHashPercent":0.004999999888241291,"rateLimiterBreakerResetTimeMs":300000,"rateLimiterRps":10,"rateLimiterBurstCapacity":50,"maxRecentUpdatesStored":100,"maxModelVersionCacheSize":100,"maxFileSizeToSyncBytes":500000,"syncRetryMaxAttempts":3,"syncRetryInitialDelayMs":20,"syncRetryTimeMultiplier":2,"fileSyncStatusMaxCacheSize":5,"successiveSyncsRequiredForReliance":5,"extraSuccessfulSyncsNeededAfterErrors":0,"bigChangeStrippingThresholdBytes":10000,"lastNUpdatesToSend":15,"fileSyncStatusTtlMs":300000,"syncDebounceMs":250,"syncUpdateThreshold":10}
+2025-05-16 02:34:21.253 [info] File sync enabled status: true
+2025-05-16 02:34:21.253 [info] Starting sync of visible tabs
+2025-05-16 02:34:21.253 [info] Synced all visible tabs in 0.12501599997631274ms
+2025-05-16 02:34:29.076 [info] Synced file src/app/(game)/game/[gameId]/page.js modelVersion=4 in 261.23781099999906ms
+2025-05-16 02:34:31.120 [info] Synced file src/app/(game)/game/[gameId]/page.js modelVersion=8 in 382.50580699997954ms
+2025-05-16 02:43:15.328 [info] Handled visible editors change in 0.4040309999836609ms
+2025-05-16 02:43:15.486 [info] Handled visible editors change in 74.54781200003345ms
+2025-05-16 02:48:54.697 [info] Handled visible editors change in 0.27440700004808605ms
+2025-05-16 02:48:56.095 [info] Uploaded file src/app/(game)/game/[gameId]/page.js modelVersion=1 in 823.2294880000409ms
+2025-05-16 02:48:56.095 [info] Handled visible editors change in 1332.6444420001935ms
+2025-05-16 02:49:01.821 [info] Handled visible editors change in 0.21441300003789365ms
+2025-05-16 02:49:02.444 [info] Uploaded file src/lib/db/mongodb.ts modelVersion=1 in 207.08679500012659ms
+2025-05-16 02:49:02.444 [info] Handled visible editors change in 582.3872869999614ms
+2025-05-16 02:49:18.264 [info] Synced file src/lib/db/mongodb.ts modelVersion=2 in 159.3273030000273ms
+2025-05-16 02:49:18.563 [info] Synced file src/lib/db/mongodb.ts modelVersion=3 in 161.69268699991517ms
+2025-05-16 02:49:19.207 [info] Synced file src/lib/db/mongodb.ts modelVersion=5 in 311.19087699986994ms
+2025-05-16 02:49:19.442 [info] Synced file src/lib/db/mongodb.ts modelVersion=6 in 245.2453459999524ms
+2025-05-16 02:49:19.647 [info] [ENABLED STATUS] Filesync enabled from server.
+2025-05-16 02:49:19.855 [info] Fetched fsConfig in 208.24029299989343ms
+2025-05-16 02:49:19.855 [info] FSConfig response: {"checkFilesyncHashPercent":0.004999999888241291,"rateLimiterBreakerResetTimeMs":300000,"rateLimiterRps":10,"rateLimiterBurstCapacity":50,"maxRecentUpdatesStored":100,"maxModelVersionCacheSize":100,"maxFileSizeToSyncBytes":500000,"syncRetryMaxAttempts":3,"syncRetryInitialDelayMs":20,"syncRetryTimeMultiplier":2,"fileSyncStatusMaxCacheSize":5,"successiveSyncsRequiredForReliance":5,"extraSuccessfulSyncsNeededAfterErrors":0,"bigChangeStrippingThresholdBytes":10000,"lastNUpdatesToSend":15,"fileSyncStatusTtlMs":300000,"syncDebounceMs":250,"syncUpdateThreshold":10}
+2025-05-16 02:49:19.856 [info] File sync enabled status: true
+2025-05-16 02:49:19.856 [info] Starting sync of visible tabs
+2025-05-16 02:49:19.856 [info] Synced all visible tabs in 0.5099810000974685ms
+2025-05-16 02:49:20.664 [info] Synced file src/lib/db/mongodb.ts modelVersion=8 in 161.06788700004108ms
+2025-05-16 02:49:21.399 [info] Synced file src/lib/db/mongodb.ts modelVersion=9 in 156.45172700006515ms
+2025-05-16 02:49:22.290 [info] Synced file src/lib/db/mongodb.ts modelVersion=10 in 166.13794499984942ms
+2025-05-16 02:49:37.058 [info] Synced file src/lib/db/mongodb.ts modelVersion=12 in 160.94315099995583ms

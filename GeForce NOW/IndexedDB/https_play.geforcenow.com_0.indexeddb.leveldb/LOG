@@ -1,0 +1,8 @@
+2026/01/17-20:11:17.371 150eac Reusing MANIFEST /home/malk/.config/GeForce NOW/IndexedDB/https_play.geforcenow.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/01/17-20:11:17.372 150eac Recovering log #3
+2026/01/17-20:11:17.373 150eac Reusing old log /home/malk/.config/GeForce NOW/IndexedDB/https_play.geforcenow.com_0.indexeddb.leveldb/000003.log 
+2026/01/17-20:11:35.514 150ef2 Manual compaction at level-0 from '\x00\x04\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x05\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/01/17-20:11:35.520 150eac Level-0 table #5: started
+2026/01/17-20:11:35.523 150eac Level-0 table #5: 184247 bytes OK
+2026/01/17-20:11:35.524 150eac Delete type=0 #3
+2026/01/17-20:11:35.525 150eac Manual compaction at level-0 from '\x00\x05\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x06\x00\x00\x00' @ 0 : 0; will stop at (end)
